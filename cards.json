@@ -1,0 +1,2562 @@
+[
+ {
+  "feature": 7168,
+  "group": "real",
+  "says": "words related to hiking trails",
+  "fires": 0,
+  "quarter": 0,
+  "text": " android:fillColor=\"#FF000000\"\n       >> <<  android:pathData=\""
+ },
+ {
+  "feature": 21010,
+  "group": "real",
+  "says": "references to monetary amounts",
+  "fires": 0,
+  "quarter": 0,
+  "text": " space $H^2$ and the model spaces $K_\\The >>ta<<  = H^2 \\"
+ },
+ {
+  "feature": 23449,
+  "group": "swapped",
+  "says": "specific versions of JavaScript (ES5, ES9, ES8, ES6, ES7) in text",
+  "fires": 1,
+  "quarter": 1,
+  "text": " Government Agency\nEditorial Offices RI \u2022 4111, Sta. 227 >> Night<<  - PR \u25a0 4776"
+ },
+ {
+  "feature": 22301,
+  "group": "swapped",
+  "says": "instances where the text formatting is not standard text, such as special characters or formatting markers",
+  "fires": 1,
+  "quarter": 4,
+  "text": ", cyber warfare, and information security. ASD is part of the Australian Intelligence >> Community<< . ASD's role within"
+ },
+ {
+  "feature": 11216,
+  "group": "swapped",
+  "says": "government agencies and regulatory bodies",
+  "fires": 0,
+  "quarter": 0,
+  "text": " the trajectory of the bill\u2019s path to becoming law, as the >> Conservatives<<  used their majority in the"
+ },
+ {
+  "feature": 8494,
+  "group": "real",
+  "says": "legal and legislative terms and references",
+  "fires": 0,
+  "quarter": 0,
+  "text": " Here an example\npar = \"1 2\" #two values for the >> parameter<< \nf(x,"
+ },
+ {
+  "feature": 22862,
+  "group": "real",
+  "says": "names of people and positions in political contexts",
+  "fires": 0,
+  "quarter": 0,
+  "text": " gives his thoughts on the fight and why he feels he won as well as >> what<< \u2019s next for"
+ },
+ {
+  "feature": 3838,
+  "group": "real",
+  "says": "mentions of the length of written works in terms of pages",
+  "fires": 0,
+  "quarter": 0,
+  "text": "CompareNetObjectsTests.TestClasses\r\n{\r\n >> <<    public interface IL"
+ },
+ {
+  "feature": 8222,
+  "group": "swapped",
+  "says": "descriptive phrases or clauses introduced by words such as 'which', 'that', and 'and'",
+  "fires": 0,
+  "quarter": 0,
+  "text": "\nSo we looked at the emission line spectra of noble gases in the >> lab<<  today (hydrogen,"
+ },
+ {
+  "feature": 22301,
+  "group": "swapped",
+  "says": "instances where the text formatting is not standard text, such as special characters or formatting markers",
+  "fires": 0,
+  "quarter": 0,
+  "text": " of trienes (E,E,Z)-1a-d, >> (<< E,E,Z"
+ },
+ {
+  "feature": 19555,
+  "group": "swapped",
+  "says": "references to the sports team \"Wolfpack\"",
+  "fires": 1,
+  "quarter": 3,
+  "text": " there are asynchronous operations that weren't\n  stopped in your tests. Consider >> running<<  Jest with\n "
+ },
+ {
+  "feature": 16644,
+  "group": "real",
+  "says": "terms related to reversing or undoing actions or processes",
+  "fires": 1,
+  "quarter": 1,
+  "text": "\u982d\u304b\u3089\u8840\u3092\u6d41\u3057\u3066\u6b7b\u3093 >>\u3067<< \u304a\u308a\u3001\ufffd"
+ },
+ {
+  "feature": 12623,
+  "group": "swapped",
+  "says": "information related to global sea level rise, climate change, and atmospheric conditions",
+  "fires": 0,
+  "quarter": 0,
+  "text": " Delisle: Graphic Novels you must read!\n\nA package arrived >> from<<  Lahore via TCS"
+ },
+ {
+  "feature": 23827,
+  "group": "real",
+  "says": "references to the brand \"Cadbury\"",
+  "fires": 1,
+  "quarter": 2,
+  "text": "<|endoftext|>Benign Childhood Epilepsy with >> Cent<< roTemporal Spikes"
+ },
+ {
+  "feature": 20886,
+  "group": "swapped",
+  "says": "measurements including lengths, distances, and heights specified in various units",
+  "fires": 0,
+  "quarter": 0,
+  "text": " alkaline manganese dry cells.\nThe objective of this work was >> to<<  test the compliance of commercially"
+ },
+ {
+  "feature": 15703,
+  "group": "swapped",
+  "says": "words related to military actions and strategies",
+  "fires": 0,
+  "quarter": 0,
+  "text": "83.\nSupreme Court of Oklahoma.\nMarch 25, 1952. >>\n<< Champion, Champion &"
+ },
+ {
+  "feature": 24476,
+  "group": "swapped",
+  "says": "words related to environmental issues",
+  "fires": 1,
+  "quarter": 3,
+  "text": " in 26 years. (AP Photo/Leuser International Foundation) NO SAL >>ES<< \n\nSeven Sumat"
+ },
+ {
+  "feature": 11478,
+  "group": "real",
+  "says": "texts discussing roles or actions of individuals in different contexts",
+  "fires": 0,
+  "quarter": 0,
+  "text": "SD-style\n// license that can be found in the LICENSE file >>.<< \n\n// Package nil"
+ },
+ {
+  "feature": 22301,
+  "group": "swapped",
+  "says": "instances where the text formatting is not standard text, such as special characters or formatting markers",
+  "fires": 0,
+  "quarter": 0,
+  "text": " looking for a way intercept all requests going to all the defined methods.\n >>\n<< (defined=whatever is"
+ },
+ {
+  "feature": 8222,
+  "group": "swapped",
+  "says": "descriptive phrases or clauses introduced by words such as 'which', 'that', and 'and'",
+  "fires": 1,
+  "quarter": 2,
+  "text": "\\/160_F_103869225_GravcrexK >>aj<< 56QTQA"
+ },
+ {
+  "feature": 19545,
+  "group": "swapped",
+  "says": "technical details and specifications",
+  "fires": 1,
+  "quarter": 1,
+  "text": " is the latest in a surge of union support going to Clinton over Sanders. >> AF<< GE National President J."
+ },
+ {
+  "feature": 11216,
+  "group": "swapped",
+  "says": "government agencies and regulatory bodies",
+  "fires": 1,
+  "quarter": 1,
+  "text": "-block walls washed in dingy fluorescent light, a cramped elevator, slow >> and<<  rickety,"
+ },
+ {
+  "feature": 19555,
+  "group": "swapped",
+  "says": "references to the sports team \"Wolfpack\"",
+  "fires": 1,
+  "quarter": 1,
+  "text": "is and Andrejs Up\u012bts, among many others), but he also >> translated<<  from Estonian into Lat"
+ },
+ {
+  "feature": 11770,
+  "group": "real",
+  "says": "the word \"all.\"",
+  "fires": 1,
+  "quarter": 3,
+  "text": " mfs out here making hella bread off of us independent artists giving us >> all<<  false hope\u2019s"
+ },
+ {
+  "feature": 19555,
+  "group": "swapped",
+  "says": "references to the sports team \"Wolfpack\"",
+  "fires": 0,
+  "quarter": 0,
+  "text": " their packaging and taste. I attend Asheville High School and work with Youth Em >>powered<<  Solutions, a youth advocacy"
+ },
+ {
+  "feature": 19545,
+  "group": "swapped",
+  "says": "technical details and specifications",
+  "fires": 1,
+  "quarter": 3,
+  "text": " xmlns:xsi=\"http://www.w3.org/ >>2001<< /XMLSchema"
+ },
+ {
+  "feature": 22862,
+  "group": "real",
+  "says": "names of people and positions in political contexts",
+  "fires": 0,
+  "quarter": 0,
+  "text": " very first sketch challenge AND I've embossed a card for the first >> time<< ! Woohoo!!!"
+ },
+ {
+  "feature": 19555,
+  "group": "swapped",
+  "says": "references to the sports team \"Wolfpack\"",
+  "fires": 0,
+  "quarter": 0,
+  "text": " that it plans to turn over part of its IT operations to two India- >>based<<  outsourcing firms, despite a"
+ },
+ {
+  "feature": 2591,
+  "group": "real",
+  "says": "phrases containing the sequence \"gu\"",
+  "fires": 1,
+  "quarter": 4,
+  "text": "<|endoftext|>J\u00e1 em 1992 al >>gu<< \u00e9m percebeu"
+ },
+ {
+  "feature": 12407,
+  "group": "swapped",
+  "says": "words related to the publishing and dissemination of information",
+  "fires": 1,
+  "quarter": 3,
+  "text": " of the License at\n * http://www.apache.org/lic >>enses<< /LICENSE-"
+ },
+ {
+  "feature": 3299,
+  "group": "swapped",
+  "says": "phrases describing strong and clear contrasts",
+  "fires": 0,
+  "quarter": 0,
+  "text": "ON, ORTH, and THOMPSON, JJ.\nPER >> C<< URIAM:\nThis"
+ },
+ {
+  "feature": 7168,
+  "group": "real",
+  "says": "words related to hiking trails",
+  "fires": 0,
+  "quarter": 0,
+  "text": "  (a) -1  (b) 14  (c) >> -<< 5\nc\nWhich"
+ },
+ {
+  "feature": 8222,
+  "group": "swapped",
+  "says": "descriptive phrases or clauses introduced by words such as 'which', 'that', and 'and'",
+  "fires": 1,
+  "quarter": 1,
+  "text": " regardless of which side Mauricio Pochettino sends out to face Yeov >>il<< .\n\nThe Southampton"
+ },
+ {
+  "feature": 7168,
+  "group": "real",
+  "says": "words related to hiking trails",
+  "fires": 1,
+  "quarter": 2,
+  "text": "lay, either as a first cost or for the rehabilitation and updating of existing >> track<< age and railway cars or"
+ },
+ {
+  "feature": 23583,
+  "group": "swapped",
+  "says": "proper nouns related to individuals or organizations",
+  "fires": 1,
+  "quarter": 2,
+  "text": "ordans from china\nmist, following a path that Gale does not >> know<<  but that\nafter what"
+ },
+ {
+  "feature": 23107,
+  "group": "real",
+  "says": "references to gender differences, specifically focusing on boys",
+  "fires": 0,
+  "quarter": 0,
+  "text": " over 110,000 individual visitors every month, more than twice the readers of >> any<<  other dog publication.\n"
+ },
+ {
+  "feature": 22636,
+  "group": "real",
+  "says": "phrases related to formal statements or declarations",
+  "fires": 0,
+  "quarter": 0,
+  "text": ". The antifungal susceptibilities determined with CLSI M38- >>A<< 2 (and Etest"
+ },
+ {
+  "feature": 24306,
+  "group": "swapped",
+  "says": "event locations and times",
+  "fires": 1,
+  "quarter": 1,
+  "text": "\u00fatbol Salvadore\u00f1o\n\nThe 2019\u201320 season ( >>offic<< ially known as Liga de"
+ },
+ {
+  "feature": 8222,
+  "group": "swapped",
+  "says": "descriptive phrases or clauses introduced by words such as 'which', 'that', and 'and'",
+  "fires": 0,
+  "quarter": 0,
+  "text": "ermacentor andersoni ticks were collected by flagging vegetation in 18 >> can<< yons bordering the B"
+ },
+ {
+  "feature": 6700,
+  "group": "swapped",
+  "says": "references to a single-payer healthcare system",
+  "fires": 0,
+  "quarter": 0,
+  "text": "Vs (which are truly Ancillas),\nReturn to \"resting >> states<< \", just like Neur"
+ },
+ {
+  "feature": 22301,
+  "group": "swapped",
+  "says": "instances where the text formatting is not standard text, such as special characters or formatting markers",
+  "fires": 0,
+  "quarter": 0,
+  "text": " through the lemon cucumber patch at Terra Nova Farm. \"I really like >> harvesting<< . I like working with"
+ },
+ {
+  "feature": 8494,
+  "group": "real",
+  "says": "legal and legislative terms and references",
+  "fires": 1,
+  "quarter": 1,
+  "text": " cells in early allergic reactions are memory T cells secreting helper type 2 >> (<< TH2)-like cytok"
+ },
+ {
+  "feature": 10627,
+  "group": "real",
+  "says": "height and weight measurements of individuals",
+  "fires": 1,
+  "quarter": 4,
+  "text": "<|endoftext|>Garden Eels live in the sand. They are long, skinny >>,<<  active and fascinating, as"
+ },
+ {
+  "feature": 13068,
+  "group": "real",
+  "says": "place names or geographical locations",
+  "fires": 1,
+  "quarter": 2,
+  "text": " few thousand votes between the two candidates for governor, election night during the US >> mid<< terms in Wisconsin could not"
+ },
+ {
+  "feature": 22636,
+  "group": "real",
+  "says": "phrases related to formal statements or declarations",
+  "fires": 0,
+  "quarter": 0,
+  "text": " during the last 19 years.\n\nIn this important space for reflection \u2013 >> in<<  which Commander Hugo Ch\u00e1"
+ },
+ {
+  "feature": 22301,
+  "group": "swapped",
+  "says": "instances where the text formatting is not standard text, such as special characters or formatting markers",
+  "fires": 1,
+  "quarter": 1,
+  "text": ".\n\nLt. John Corina of the Los Angeles County Sheriff's >> Office<<  said the suspect, who"
+ },
+ {
+  "feature": 7168,
+  "group": "real",
+  "says": "words related to hiking trails",
+  "fires": 0,
+  "quarter": 0,
+  "text": "?\n\nEs klingt fast wie eine Metafrage >>,<<  aber wie spricht"
+ },
+ {
+  "feature": 2943,
+  "group": "swapped",
+  "says": "phrases related to specific geographical locations",
+  "fires": 0,
+  "quarter": 0,
+  "text": " her unrelenting support of his state \u2013 from Presidents Harry Truman to Barack Obama >>.<<  Nevertheless, congressional Democrats decided"
+ },
+ {
+  "feature": 18063,
+  "group": "real",
+  "says": "titles or positions within a company along with the word \"senior\" or \"managing\"",
+  "fires": 0,
+  "quarter": 0,
+  "text": " through the Chinese messaging app QQ. The couple planned on using the money >> from<<  the sale to buy several"
+ },
+ {
+  "feature": 2591,
+  "group": "real",
+  "says": "phrases containing the sequence \"gu\"",
+  "fires": 0,
+  "quarter": 0,
+  "text": "At its I/O developer conference on Wednesday, Google said it\u2019 >>s<<  working with Qualcomm on a"
+ },
+ {
+  "feature": 23449,
+  "group": "swapped",
+  "says": "specific versions of JavaScript (ES5, ES9, ES8, ES6, ES7) in text",
+  "fires": 0,
+  "quarter": 0,
+  "text": " outfit Elcomsoft has just filed for a US patent which leverages GPUs >> to<<  crack passwords. Their approach"
+ },
+ {
+  "feature": 11770,
+  "group": "real",
+  "says": "the word \"all.\"",
+  "fires": 1,
+  "quarter": 4,
+  "text": " the official Burpee 350 W.O.D. site where we will >> all<<  come together on Oct 4"
+ },
+ {
+  "feature": 23449,
+  "group": "swapped",
+  "says": "specific versions of JavaScript (ES5, ES9, ES8, ES6, ES7) in text",
+  "fires": 0,
+  "quarter": 0,
+  "text": " list_iterator garbage collect its consumed values?\n\nSuppose I have >> li<<  = iter([1,"
+ },
+ {
+  "feature": 23583,
+  "group": "swapped",
+  "says": "proper nouns related to individuals or organizations",
+  "fires": 0,
+  "quarter": 0,
+  "text": " <gtest/gtest.h>\n#include \"../W >>BA<< ES.h\"\n"
+ },
+ {
+  "feature": 12623,
+  "group": "swapped",
+  "says": "information related to global sea level rise, climate change, and atmospheric conditions",
+  "fires": 1,
+  "quarter": 2,
+  "text": " p\u00e5 dagen 8. april, bare et halvt \u00e5 >>r<<  f\u00f8r han"
+ },
+ {
+  "feature": 2943,
+  "group": "swapped",
+  "says": "phrases related to specific geographical locations",
+  "fires": 1,
+  "quarter": 1,
+  "text": " and weathered, revealing the woods natural texture and characteristics. Imperfections >> are<<  what makes this corner TV"
+ },
+ {
+  "feature": 24306,
+  "group": "swapped",
+  "says": "event locations and times",
+  "fires": 1,
+  "quarter": 3,
+  "text": "uskin\u2019s post in her own inimitable style (linked >> to<<  above) but I would"
+ },
+ {
+  "feature": 13068,
+  "group": "real",
+  "says": "place names or geographical locations",
+  "fires": 0,
+  "quarter": 0,
+  "text": " or whooshing sound. While tinnitus isn\u2019t fully >> understood<< , it\u2019s"
+ },
+ {
+  "feature": 19992,
+  "group": "real",
+  "says": "United States Senators",
+  "fires": 1,
+  "quarter": 1,
+  "text": "<|endoftext|>-------------------- >>--<<  Forwarded by Darron"
+ },
+ {
+  "feature": 3922,
+  "group": "swapped",
+  "says": "proper names of people or places",
+  "fires": 1,
+  "quarter": 1,
+  "text": "URAL_CATEGORY = {ZERO: \"zero\", >> ONE<< : \"one\", TWO"
+ },
+ {
+  "feature": 23449,
+  "group": "swapped",
+  "says": "specific versions of JavaScript (ES5, ES9, ES8, ES6, ES7) in text",
+  "fires": 0,
+  "quarter": 0,
+  "text": " area, which includes Southern Indiana. In Kentucky, it travels through Jefferson County >>,<<  from I-65 in"
+ },
+ {
+  "feature": 19545,
+  "group": "swapped",
+  "says": "technical details and specifications",
+  "fires": 1,
+  "quarter": 2,
+  "text": "-mediated lysis by MgSO(4), harvesting of cells by >> centrif<< ugation, and res"
+ },
+ {
+  "feature": 20488,
+  "group": "swapped",
+  "says": "URLs or web links containing 'co'",
+  "fires": 1,
+  "quarter": 4,
+  "text": "\nR-CNC150\n\nCondition:\n\nNew\n\n >>C<< ALL FOR AVAILA"
+ },
+ {
+  "feature": 12623,
+  "group": "swapped",
+  "says": "information related to global sea level rise, climate change, and atmospheric conditions",
+  "fires": 0,
+  "quarter": 0,
+  "text": " do is print the document with an efficient cartridge that is capable of printing more >> number<<  of copies. 123 HP"
+ },
+ {
+  "feature": 23827,
+  "group": "real",
+  "says": "references to the brand \"Cadbury\"",
+  "fires": 0,
+  "quarter": 0,
+  "text": "rielle Avenue was closed to traffic by police vehicles, and students were gathered >> outside<<  the school. Councilman"
+ },
+ {
+  "feature": 49,
+  "group": "real",
+  "says": "economic terms related to prices and cost",
+  "fires": 1,
+  "quarter": 2,
+  "text": " on json array returns undefined\n\nI have following json encoded array coming from >> a<< jax call \n"
+ },
+ {
+  "feature": 49,
+  "group": "real",
+  "says": "economic terms related to prices and cost",
+  "fires": 1,
+  "quarter": 4,
+  "text": " android app which use Google Map feature. I want my app installed on phones >> which<<  does not install Google Map"
+ },
+ {
+  "feature": 19992,
+  "group": "real",
+  "says": "United States Senators",
+  "fires": 0,
+  "quarter": 0,
+  "text": " to protect their lives, their health, their families and communities.\n\n >>Acc<< urate information, provided early"
+ },
+ {
+  "feature": 18063,
+  "group": "real",
+  "says": "titles or positions within a company along with the word \"senior\" or \"managing\"",
+  "fires": 0,
+  "quarter": 0,
+  "text": "rd Generation Partnership Project) LTE (Long Term Evolution) that is an advancement >> of<<  UMTS (Universal Mobile"
+ },
+ {
+  "feature": 22636,
+  "group": "real",
+  "says": "phrases related to formal statements or declarations",
+  "fires": 1,
+  "quarter": 4,
+  "text": " be low on our list of concerns for civilizational existential risk,\" Musk said >> in<<  one of a series of"
+ },
+ {
+  "feature": 6700,
+  "group": "swapped",
+  "says": "references to a single-payer healthcare system",
+  "fires": 0,
+  "quarter": 0,
+  "text": "raw House, a historic home located near Garrett in Keyser Township, De >>Kal<< b County, Indiana."
+ },
+ {
+  "feature": 7168,
+  "group": "real",
+  "says": "words related to hiking trails",
+  "fires": 1,
+  "quarter": 1,
+  "text": "(\"wifi_only\"),\n    /**\n    >> <<  * The dispatcher will assume"
+ },
+ {
+  "feature": 19992,
+  "group": "real",
+  "says": "United States Senators",
+  "fires": 1,
+  "quarter": 2,
+  "text": "sc Edit.GoToImplementation<CR>\nFYI my full >> vs<< vimrc is here,"
+ },
+ {
+  "feature": 6700,
+  "group": "swapped",
+  "says": "references to a single-payer healthcare system",
+  "fires": 0,
+  "quarter": 0,
+  "text": "to reenter the workforce. It collects jobs directly from company websites (so >>\n<< no recruiter spam),"
+ },
+ {
+  "feature": 18063,
+  "group": "real",
+  "says": "titles or positions within a company along with the word \"senior\" or \"managing\"",
+  "fires": 1,
+  "quarter": 4,
+  "text": "\n Nadim Issa \u2013 engineer, mixing, producer\n Drew Guido \u2013 >> assistant<<  engineer\n Joe LaPort"
+ },
+ {
+  "feature": 20488,
+  "group": "swapped",
+  "says": "URLs or web links containing 'co'",
+  "fires": 1,
+  "quarter": 3,
+  "text": " was the thirteenth Astronomer Royal from 1982 to 1990.\n\n >>Bi<< ography\n\nEducation\n"
+ },
+ {
+  "feature": 24462,
+  "group": "real",
+  "says": "numerical data and statistics",
+  "fires": 0,
+  "quarter": 0,
+  "text": ":\n\nWhy can't SBT's thread context classloader load JD >>K<<  classfiles as resources?"
+ },
+ {
+  "feature": 3299,
+  "group": "swapped",
+  "says": "phrases describing strong and clear contrasts",
+  "fires": 0,
+  "quarter": 0,
+  "text": " Film Festival wrapped, the fledgling Montclair Film Festival, which has been discussed >> and<<  organized and dreamed about for"
+ },
+ {
+  "feature": 19992,
+  "group": "real",
+  "says": "United States Senators",
+  "fires": 0,
+  "quarter": 0,
+  "text": "a44d2b8#.axo45awhb\n >>======<< \nflukus\nJud"
+ },
+ {
+  "feature": 12407,
+  "group": "swapped",
+  "says": "words related to the publishing and dissemination of information",
+  "fires": 0,
+  "quarter": 0,
+  "text": " command) \n$ sync --help\nUsage: sync [OPTION >>]<<  [FILE]...\n"
+ },
+ {
+  "feature": 21894,
+  "group": "swapped",
+  "says": "words related to motion or movement",
+  "fires": 1,
+  "quarter": 3,
+  "text": "<|endoftext|>Dynamic and volumetric variables of >> fluid<<  responsiveness fail during immediate post"
+ },
+ {
+  "feature": 20886,
+  "group": "swapped",
+  "says": "measurements including lengths, distances, and heights specified in various units",
+  "fires": 1,
+  "quarter": 3,
+  "text": " make public accusations.\nU.K. Prime Minister Theresa May chose the >> bold<<  course Monday of, essentially"
+ },
+ {
+  "feature": 17714,
+  "group": "real",
+  "says": "terms related to legal and familial relationships",
+  "fires": 0,
+  "quarter": 0,
+  "text": "\nMovavi Video Suite is comprehensive video making software that helps you create >> professional<< -looking movies and slides"
+ },
+ {
+  "feature": 23583,
+  "group": "swapped",
+  "says": "proper nouns related to individuals or organizations",
+  "fires": 1,
+  "quarter": 1,
+  "text": "nomial curve fitting to analyze my data (polyfit and polyval) >> and<<  i got the curve like"
+ },
+ {
+  "feature": 8494,
+  "group": "real",
+  "says": "legal and legislative terms and references",
+  "fires": 0,
+  "quarter": 0,
+  "text": "Genetic Knowledge Base (PharmGKB), an integrated data resource to >> support<<  the NIGMS Pharmac"
+ },
+ {
+  "feature": 20488,
+  "group": "swapped",
+  "says": "URLs or web links containing 'co'",
+  "fires": 0,
+  "quarter": 0,
+  "text": "acks to offer sports wagering. While New Jersey has already filed a >> notice<<  that it will appeal the"
+ },
+ {
+  "feature": 24462,
+  "group": "real",
+  "says": "numerical data and statistics",
+  "fires": 1,
+  "quarter": 3,
+  "text": "<|endoftext|>Welcome to nose2\n\nnose2 is the successor >> to<<  nose .\n\nIt"
+ },
+ {
+  "feature": 8222,
+  "group": "swapped",
+  "says": "descriptive phrases or clauses introduced by words such as 'which', 'that', and 'and'",
+  "fires": 1,
+  "quarter": 3,
+  "text": ", we examined the effects of common agricultural carbamate insecticides, ald >>ic<< arb and methomyl"
+ },
+ {
+  "feature": 19545,
+  "group": "swapped",
+  "says": "technical details and specifications",
+  "fires": 0,
+  "quarter": 0,
+  "text": "). In Europe, its incidence is estimated at around 1--2 cases per >> million<<  in children aged 10--"
+ },
+ {
+  "feature": 19992,
+  "group": "real",
+  "says": "United States Senators",
+  "fires": 0,
+  "quarter": 0,
+  "text": ", they will be asked whether the visitor wants to go to the mobile version >> or<<  the normal version.\n"
+ },
+ {
+  "feature": 23583,
+  "group": "swapped",
+  "says": "proper nouns related to individuals or organizations",
+  "fires": 0,
+  "quarter": 0,
+  "text": "actor in the treatment of experimental post-hepatectomy liver failure >>.<<  Our experimental model included a"
+ },
+ {
+  "feature": 8494,
+  "group": "real",
+  "says": "legal and legislative terms and references",
+  "fires": 0,
+  "quarter": 0,
+  "text": " Pixel series is populous for the bunch of problems it has faced right after launch >>.<< \n\nThe new Pixel"
+ },
+ {
+  "feature": 49,
+  "group": "real",
+  "says": "economic terms related to prices and cost",
+  "fires": 0,
+  "quarter": 0,
+  "text": "me pathway in the diatom Thalassiosira pseudonana and >> the<<  red alga Cyanid"
+ },
+ {
+  "feature": 21010,
+  "group": "real",
+  "says": "references to monetary amounts",
+  "fires": 1,
+  "quarter": 4,
+  "text": "em Sterling, best known for shopping in Poundland, despite earning triple figures >> a<<  week, today was seen"
+ },
+ {
+  "feature": 20886,
+  "group": "swapped",
+  "says": "measurements including lengths, distances, and heights specified in various units",
+  "fires": 0,
+  "quarter": 0,
+  "text": " the Airplanista Aviation Blog, where I take a lighthearted look at >> general<<  and business aviation, the"
+ },
+ {
+  "feature": 16644,
+  "group": "real",
+  "says": "terms related to reversing or undoing actions or processes",
+  "fires": 0,
+  "quarter": 0,
+  "text": "sorted soil performed longer lifetime until clogging than sorted fine soil. Removal >> of<<  SS, COD,"
+ },
+ {
+  "feature": 10627,
+  "group": "real",
+  "says": "height and weight measurements of individuals",
+  "fires": 0,
+  "quarter": 0,
+  "text": " study was carried out to identify the association between diarrhea in 0-2 year >>-<< old children and children's"
+ },
+ {
+  "feature": 49,
+  "group": "real",
+  "says": "economic terms related to prices and cost",
+  "fires": 1,
+  "quarter": 3,
+  "text": " Interface or abbreviated as UI can defined as the connection between the user and >> the<<  technological device the person is"
+ },
+ {
+  "feature": 8222,
+  "group": "swapped",
+  "says": "descriptive phrases or clauses introduced by words such as 'which', 'that', and 'and'",
+  "fires": 0,
+  "quarter": 0,
+  "text": "\nUnited States District Court, D. South Dakota, Southern Division.\n >>October<<  12, 1995.\n"
+ },
+ {
+  "feature": 2591,
+  "group": "real",
+  "says": "phrases containing the sequence \"gu\"",
+  "fires": 1,
+  "quarter": 1,
+  "text": " langer te erkennen als wettig staats >>ho<< ofd. Venezuela is"
+ },
+ {
+  "feature": 3922,
+  "group": "swapped",
+  "says": "proper names of people or places",
+  "fires": 1,
+  "quarter": 2,
+  "text": " the late-time density field. These fluctuations are not fully characterized by traditional >> two<< -point statistics, such"
+ },
+ {
+  "feature": 13068,
+  "group": "real",
+  "says": "place names or geographical locations",
+  "fires": 1,
+  "quarter": 4,
+  "text": "-Coast line will operate from Old Town to University City along the 5 >> Fre<< eway. There are also"
+ },
+ {
+  "feature": 49,
+  "group": "real",
+  "says": "economic terms related to prices and cost",
+  "fires": 0,
+  "quarter": 0,
+  "text": ". The first two patients developed GN with immunoglobulin A (I >>g<< A) deposits after infections"
+ },
+ {
+  "feature": 19545,
+  "group": "swapped",
+  "says": "technical details and specifications",
+  "fires": 0,
+  "quarter": 0,
+  "text": " United States: 22 yr of OPTN data.\nWe examined the outcomes >> of<<  adult intestinal transplants ("
+ },
+ {
+  "feature": 20886,
+  "group": "swapped",
+  "says": "measurements including lengths, distances, and heights specified in various units",
+  "fires": 1,
+  "quarter": 1,
+  "text": " aspect=\"variable\" h=\"54.8\" name=\"ACM\" >> stroke<< width=\"inherit"
+ },
+ {
+  "feature": 21894,
+  "group": "swapped",
+  "says": "words related to motion or movement",
+  "fires": 0,
+  "quarter": 0,
+  "text": " GameFAQs Message Boards as a guest. Sign Up for free (or >> Log<<  In if you already have"
+ },
+ {
+  "feature": 23827,
+  "group": "real",
+  "says": "references to the brand \"Cadbury\"",
+  "fires": 1,
+  "quarter": 3,
+  "text": " proc = new Process();\n  proc.StartInfo.FileName = >> cf<< g.PG"
+ },
+ {
+  "feature": 22636,
+  "group": "real",
+  "says": "phrases related to formal statements or declarations",
+  "fires": 0,
+  "quarter": 0,
+  "text": " network. A typical network data packet will therefore have multiple headers formed in a >> nested<<  arrangement as the data packet"
+ },
+ {
+  "feature": 22862,
+  "group": "real",
+  "says": "names of people and positions in political contexts",
+  "fires": 0,
+  "quarter": 0,
+  "text": " using Java\n\nhave started learning Java recently and was looking into some easy >> algorithms<< .\nI found the"
+ },
+ {
+  "feature": 15703,
+  "group": "swapped",
+  "says": "words related to military actions and strategies",
+  "fires": 0,
+  "quarter": 0,
+  "text": " multiple admissions. Only 19 of the 52 admissions led to a final diagnosis of >> sh<< unt malfunction. No source"
+ },
+ {
+  "feature": 49,
+  "group": "real",
+  "says": "economic terms related to prices and cost",
+  "fires": 1,
+  "quarter": 1,
+  "text": "<|endoftext|>Q:\n\nShow that $\\lim_{ >>x<< \\to \\infty"
+ },
+ {
+  "feature": 3922,
+  "group": "swapped",
+  "says": "proper names of people or places",
+  "fires": 0,
+  "quarter": 0,
+  "text": "is, a term used to describe formation of two eukaryotic daughter >> cells<< , is now being used"
+ },
+ {
+  "feature": 24476,
+  "group": "swapped",
+  "says": "words related to environmental issues",
+  "fires": 1,
+  "quarter": 1,
+  "text": "<|endoftext|>ARMED >> SERVICES<<  BOARD OF CONTRACT"
+ },
+ {
+  "feature": 8494,
+  "group": "real",
+  "says": "legal and legislative terms and references",
+  "fires": 1,
+  "quarter": 2,
+  "text": " in the two omega-3 fatty acids, eicosapentaeno >>ic<<  acid and docosahe"
+ },
+ {
+  "feature": 22636,
+  "group": "real",
+  "says": "phrases related to formal statements or declarations",
+  "fires": 0,
+  "quarter": 0,
+  "text": "\nWOODBRIDGE, VA (Newsweek) \u2013 After a long >> man<< hunt of an alleged MS"
+ },
+ {
+  "feature": 3838,
+  "group": "real",
+  "says": "mentions of the length of written works in terms of pages",
+  "fires": 1,
+  "quarter": 1,
+  "text": ".  The railway forms a section of the Huhanrong passenger- >>ded<< icated line from Shanghai to"
+ },
+ {
+  "feature": 3838,
+  "group": "real",
+  "says": "mentions of the length of written works in terms of pages",
+  "fires": 0,
+  "quarter": 0,
+  "text": " Arctic National Wildlife Refuge to drilling.  The legislation battle continues next week. >> <<   Peter also says the"
+ },
+ {
+  "feature": 15703,
+  "group": "swapped",
+  "says": "words related to military actions and strategies",
+  "fires": 1,
+  "quarter": 4,
+  "text": "hole has formed on Southern Boulevard directly in front of\u2026 https://t. >>co<< /5xOpm"
+ },
+ {
+  "feature": 7168,
+  "group": "real",
+  "says": "words related to hiking trails",
+  "fires": 0,
+  "quarter": 0,
+  "text": "\nMenu\n\n\u201cVideo games sharpen math, science and reading >> skills<<  among 15-year-"
+ },
+ {
+  "feature": 2591,
+  "group": "real",
+  "says": "phrases containing the sequence \"gu\"",
+  "fires": 1,
+  "quarter": 3,
+  "text": " velha mude o jogador que tem a vez, conse >>gui<<  fazer muda-"
+ },
+ {
+  "feature": 23583,
+  "group": "swapped",
+  "says": "proper nouns related to individuals or organizations",
+  "fires": 0,
+  "quarter": 0,
+  "text": "ability, physical strength and formation of protein-deposits. High oxygen >> perme<< ability is achieved in contact"
+ },
+ {
+  "feature": 12623,
+  "group": "swapped",
+  "says": "information related to global sea level rise, climate change, and atmospheric conditions",
+  "fires": 1,
+  "quarter": 1,
+  "text": " a popup warning \u2013 in this case it was caused by attempting to install An >>Tu<< Tu. The popup reportedly"
+ },
+ {
+  "feature": 11478,
+  "group": "real",
+  "says": "texts discussing roles or actions of individuals in different contexts",
+  "fires": 1,
+  "quarter": 4,
+  "text": "<|endoftext|>ISIS, the jihadist group in Syria, Iraq and Libya, >> has<<  claimed it could purchase a"
+ },
+ {
+  "feature": 21894,
+  "group": "swapped",
+  "says": "words related to motion or movement",
+  "fires": 0,
+  "quarter": 0,
+  "text": " I\u2019ve tasted the sweet luxury that is a suite at a ballpark >>,<<  not sure I could ever"
+ },
+ {
+  "feature": 12407,
+  "group": "swapped",
+  "says": "words related to the publishing and dissemination of information",
+  "fires": 0,
+  "quarter": 0,
+  "text": ". India are scheduled to play two T20Is in Vishakhapat >>nam<<  and Bengaluru on February"
+ },
+ {
+  "feature": 3922,
+  "group": "swapped",
+  "says": "proper names of people or places",
+  "fires": 0,
+  "quarter": 0,
+  "text": ":\nint binary_search(int A[], int key, int >> im<< in, int imax"
+ },
+ {
+  "feature": 20886,
+  "group": "swapped",
+  "says": "measurements including lengths, distances, and heights specified in various units",
+  "fires": 0,
+  "quarter": 0,
+  "text": " computer storage at the Highway Safety Research Institute, University of Michigan, Ann Arbor >>.<<  In addition, 157 new"
+ },
+ {
+  "feature": 18063,
+  "group": "real",
+  "says": "titles or positions within a company along with the word \"senior\" or \"managing\"",
+  "fires": 0,
+  "quarter": 0,
+  "text": "\nAutomobile\n\nTime\n\n1\n\nJohnny Mais* >>\n<< \nEssex\n\n"
+ },
+ {
+  "feature": 3299,
+  "group": "swapped",
+  "says": "phrases describing strong and clear contrasts",
+  "fires": 1,
+  "quarter": 2,
+  "text": "  It extends along  of the lower Salmon River.\n\nArche >>ological<<  studies were conducted in the"
+ },
+ {
+  "feature": 2943,
+  "group": "swapped",
+  "says": "phrases related to specific geographical locations",
+  "fires": 1,
+  "quarter": 2,
+  "text": " Wednesday at 7:57 p.m. ET at Yankee Stadium may set >> new<<  standards for teams resting their"
+ },
+ {
+  "feature": 2943,
+  "group": "swapped",
+  "says": "phrases related to specific geographical locations",
+  "fires": 0,
+  "quarter": 0,
+  "text": "\nwhen trying to encode the URL \n\nhttp://www.example >>.<< com/events/t"
+ },
+ {
+  "feature": 2591,
+  "group": "real",
+  "says": "phrases containing the sequence \"gu\"",
+  "fires": 0,
+  "quarter": 0,
+  "text": " <= Form14.Left + Form14.Width) and (TWMM >>ove<< (Message).XPos"
+ },
+ {
+  "feature": 49,
+  "group": "real",
+  "says": "economic terms related to prices and cost",
+  "fires": 0,
+  "quarter": 0,
+  "text": "middle-risk pregnant woman at rest. Mean gestational age was 34. >>8<<  \u00b1 3.7 weeks"
+ },
+ {
+  "feature": 8222,
+  "group": "swapped",
+  "says": "descriptive phrases or clauses introduced by words such as 'which', 'that', and 'and'",
+  "fires": 1,
+  "quarter": 4,
+  "text": "Tae Isawa)\nLittle Busters! (Komari Kam >>ik<< "
+ },
+ {
+  "feature": 15703,
+  "group": "swapped",
+  "says": "words related to military actions and strategies",
+  "fires": 0,
+  "quarter": 0,
+  "text": " (CABG) has been seen in China over the past 10 years >>.<<  Over the past 4 years"
+ },
+ {
+  "feature": 17714,
+  "group": "real",
+  "says": "terms related to legal and familial relationships",
+  "fires": 0,
+  "quarter": 0,
+  "text": " the factors that influence the implementation of a safe culture. This study explored the >> knowledge<<  and attitudes of healthcare professionals"
+ },
+ {
+  "feature": 24476,
+  "group": "swapped",
+  "says": "words related to environmental issues",
+  "fires": 1,
+  "quarter": 4,
+  "text": ":\nif(Scroll == div){div.innerHTML=\"altura >> es<<  ???'\" ;}\n"
+ },
+ {
+  "feature": 11478,
+  "group": "real",
+  "says": "texts discussing roles or actions of individuals in different contexts",
+  "fires": 1,
+  "quarter": 2,
+  "text": "<|endoftext|>There is speculation whether impeachment will >> hurt<<  some House Democrats from marginal"
+ },
+ {
+  "feature": 20781,
+  "group": "real",
+  "says": "words related to magic or fantasy",
+  "fires": 1,
+  "quarter": 1,
+  "text": " Schmidt, who along with her son Charles Gress and his friend Paul H >>ilde<< brand had kidnapped a"
+ },
+ {
+  "feature": 24462,
+  "group": "real",
+  "says": "numerical data and statistics",
+  "fires": 0,
+  "quarter": 0,
+  "text": "al artery aneurysms represent a rare clinical entity, and most are >> managed<<  with endovascular techniques"
+ },
+ {
+  "feature": 9938,
+  "group": "swapped",
+  "says": "descriptions of actions currently in progress",
+  "fires": 1,
+  "quarter": 2,
+  "text": " silt, so that when it rains the water comes out a drain higher >> up<<  the road and flows down"
+ },
+ {
+  "feature": 24462,
+  "group": "real",
+  "says": "numerical data and statistics",
+  "fires": 0,
+  "quarter": 0,
+  "text": " Rights Reserved.\n// * Tool: org.unicode.cld >>r<< .icu.New"
+ },
+ {
+  "feature": 11770,
+  "group": "real",
+  "says": "the word \"all.\"",
+  "fires": 0,
+  "quarter": 0,
+  "text": " been fired if they refused to quit of their own accord.\n\nThis >> cropped<<  photo shows Georgia Bureau of"
+ },
+ {
+  "feature": 19555,
+  "group": "swapped",
+  "says": "references to the sports team \"Wolfpack\"",
+  "fires": 1,
+  "quarter": 2,
+  "text": " shutting down on Nov. 30. Since 2017, Paladins has been >> distributed<<  in China by Tencent"
+ },
+ {
+  "feature": 9938,
+  "group": "swapped",
+  "says": "descriptions of actions currently in progress",
+  "fires": 1,
+  "quarter": 1,
+  "text": "   Column 1    |    Column 2   >>\n<<   1\n  2"
+ },
+ {
+  "feature": 7168,
+  "group": "real",
+  "says": "words related to hiking trails",
+  "fires": 1,
+  "quarter": 4,
+  "text": "\nWhy Use A Fountain Pen? What Are The Benefits?\n\nF >>ountain<<  pens have many different benefits"
+ },
+ {
+  "feature": 11478,
+  "group": "real",
+  "says": "texts discussing roles or actions of individuals in different contexts",
+  "fires": 1,
+  "quarter": 3,
+  "text": "<|endoftext|>The global SCADA systems market >> is<<  prognosticated to"
+ },
+ {
+  "feature": 2591,
+  "group": "real",
+  "says": "phrases containing the sequence \"gu\"",
+  "fires": 0,
+  "quarter": 0,
+  "text": "'s whether or not the sender has a name attached to their email, as >> explained<<  in the answer.\n"
+ },
+ {
+  "feature": 17714,
+  "group": "real",
+  "says": "terms related to legal and familial relationships",
+  "fires": 1,
+  "quarter": 2,
+  "text": "\n      body:\n       >> <<  application/json:\n"
+ },
+ {
+  "feature": 12407,
+  "group": "swapped",
+  "says": "words related to the publishing and dissemination of information",
+  "fires": 1,
+  "quarter": 1,
+  "text": "<|endoftext|>/*\n * Copyright 2003-2018 Jet >>Br<< ains s.r."
+ },
+ {
+  "feature": 11216,
+  "group": "swapped",
+  "says": "government agencies and regulatory bodies",
+  "fires": 0,
+  "quarter": 0,
+  "text": " morning fresh drink ingriendients will be handcrafted providing you with the fres >>hest<<  allotment of juices,"
+ },
+ {
+  "feature": 19545,
+  "group": "swapped",
+  "says": "technical details and specifications",
+  "fires": 1,
+  "quarter": 4,
+  "text": ".\nApril 14, 2003.\n*176 Richard J. Thomas, >> Bang<< or, ME, Pro"
+ },
+ {
+  "feature": 15703,
+  "group": "swapped",
+  "says": "words related to military actions and strategies",
+  "fires": 1,
+  "quarter": 2,
+  "text": " his fury.\n\nNationals MP for Upper Hunter Michael Johnsen. >> Credit<< :Max Mason-Hub"
+ },
+ {
+  "feature": 23449,
+  "group": "swapped",
+  "says": "specific versions of JavaScript (ES5, ES9, ES8, ES6, ES7) in text",
+  "fires": 0,
+  "quarter": 0,
+  "text": "64 total valid ballots cast, the Independent National Electoral Commission (INEC) >> said<<  on Wednesday.\n\n"
+ },
+ {
+  "feature": 17714,
+  "group": "real",
+  "says": "terms related to legal and familial relationships",
+  "fires": 1,
+  "quarter": 3,
+  "text": "KeepMySeed.com\n\nEveryone who reads these lines has many >> his<< /her own accounts on"
+ },
+ {
+  "feature": 12623,
+  "group": "swapped",
+  "says": "information related to global sea level rise, climate change, and atmospheric conditions",
+  "fires": 0,
+  "quarter": 0,
+  "text": " the cell or from pathogens cause many human diseases \\[[@B6] >>\\<< ]. Protein binding can also"
+ },
+ {
+  "feature": 22636,
+  "group": "real",
+  "says": "phrases related to formal statements or declarations",
+  "fires": 1,
+  "quarter": 1,
+  "text": " in jail after being accused of possessing secret government papers.\n\nA judge >> in<<  Yangon on Wednesday rejected"
+ },
+ {
+  "feature": 3299,
+  "group": "swapped",
+  "says": "phrases describing strong and clear contrasts",
+  "fires": 1,
+  "quarter": 4,
+  "text": "\nThe act ensured those responsible for an oil spill must cleanup and restore the >> environment<< , and compensate the public"
+ },
+ {
+  "feature": 13068,
+  "group": "real",
+  "says": "place names or geographical locations",
+  "fires": 0,
+  "quarter": 0,
+  "text": "                >> <<      "
+ },
+ {
+  "feature": 21894,
+  "group": "swapped",
+  "says": "words related to motion or movement",
+  "fires": 1,
+  "quarter": 4,
+  "text": "<|endoftext|>Influence of protein transduction domains on intrace >>llular<<  delivery of macromole"
+ },
+ {
+  "feature": 21894,
+  "group": "swapped",
+  "says": "words related to motion or movement",
+  "fires": 0,
+  "quarter": 0,
+  "text": "Tissue reparative effects of macrolide antibiotics in chronic inflammatory sin >>op<< ulmonary diseases.\n"
+ },
+ {
+  "feature": 16644,
+  "group": "real",
+  "says": "terms related to reversing or undoing actions or processes",
+  "fires": 0,
+  "quarter": 0,
+  "text": " hour.\n\nVirginia Organizing, a nonpartisan statewide organization, released the >> results<<  of the 15th annual"
+ },
+ {
+  "feature": 3838,
+  "group": "real",
+  "says": "mentions of the length of written works in terms of pages",
+  "fires": 1,
+  "quarter": 3,
+  "text": "HDAC), presenting a high-tech vision of the future featuring internet- >>of<< -things (Io"
+ },
+ {
+  "feature": 12623,
+  "group": "swapped",
+  "says": "information related to global sea level rise, climate change, and atmospheric conditions",
+  "fires": 1,
+  "quarter": 3,
+  "text": "ate. glad and Its Copper(ll) Complex. service and Its Copper >>(<< I) Complex.\n"
+ },
+ {
+  "feature": 23583,
+  "group": "swapped",
+  "says": "proper nouns related to individuals or organizations",
+  "fires": 1,
+  "quarter": 4,
+  "text": "t handle it. Wind turbines have been going up rapidly in the north, >> with<<  the intention of supplying energy"
+ },
+ {
+  "feature": 6700,
+  "group": "swapped",
+  "says": "references to a single-payer healthcare system",
+  "fires": 1,
+  "quarter": 1,
+  "text": "\nHow to call \".done\" after the ajax call in Back >>bone<<  fetch calls\n\nInstead"
+ },
+ {
+  "feature": 10627,
+  "group": "real",
+  "says": "height and weight measurements of individuals",
+  "fires": 1,
+  "quarter": 2,
+  "text": " pie and two custards, actually, as I had too much pumpkin filling >> for<<  the crust. The pie"
+ },
+ {
+  "feature": 23107,
+  "group": "real",
+  "says": "references to gender differences, specifically focusing on boys",
+  "fires": 1,
+  "quarter": 1,
+  "text": " distribute over 2,000 Truth About Drugs booklets to seventh and eighth grad >>ers<<  at Stewart Airport\u2019"
+ },
+ {
+  "feature": 16644,
+  "group": "real",
+  "says": "terms related to reversing or undoing actions or processes",
+  "fires": 1,
+  "quarter": 3,
+  "text": " and structurally related compounds. We report in this preliminary study that intrace >>re<< broventricular administration of"
+ },
+ {
+  "feature": 12407,
+  "group": "swapped",
+  "says": "words related to the publishing and dissemination of information",
+  "fires": 0,
+  "quarter": 0,
+  "text": " time, really upset i didn't collect vinyl back then, missed the super >> limited<<  version.\n\nI"
+ },
+ {
+  "feature": 23107,
+  "group": "real",
+  "says": "references to gender differences, specifically focusing on boys",
+  "fires": 0,
+  "quarter": 0,
+  "text": "glycosidis linkages. Evidence has been obtained that demonstrates that the gly >>cop<< rotein forms a rigid structural"
+ },
+ {
+  "feature": 16644,
+  "group": "real",
+  "says": "terms related to reversing or undoing actions or processes",
+  "fires": 0,
+  "quarter": 0,
+  "text": "ush wrote, \u201cYoung people who come into a newsroom deserve to >> be<<  taught our trade, given"
+ },
+ {
+  "feature": 18063,
+  "group": "real",
+  "says": "titles or positions within a company along with the word \"senior\" or \"managing\"",
+  "fires": 1,
+  "quarter": 1,
+  "text": " still to be resolved,\" said the official, who is close to the Coord >>inating<<  Committee on Multilateral Export"
+ },
+ {
+  "feature": 16644,
+  "group": "real",
+  "says": "terms related to reversing or undoing actions or processes",
+  "fires": 0,
+  "quarter": 0,
+  "text": " not commonly observed in modern-day Japan, the moon viewing tradition dates back >> to<<  the Heian Period ("
+ },
+ {
+  "feature": 11770,
+  "group": "real",
+  "says": "the word \"all.\"",
+  "fires": 0,
+  "quarter": 0,
+  "text": "_tag    'application', media: 'all', 'data >>-<< turbolinks-"
+ },
+ {
+  "feature": 10627,
+  "group": "real",
+  "says": "height and weight measurements of individuals",
+  "fires": 0,
+  "quarter": 0,
+  "text": "ortes and FOX Sports GO, including 11.92 million on FOX alone >>.<< \n\nKey 2017 DAY"
+ },
+ {
+  "feature": 23827,
+  "group": "real",
+  "says": "references to the brand \"Cadbury\"",
+  "fires": 0,
+  "quarter": 0,
+  "text": "ithelial lesion of the salivary gland presenting in Auckland, New >> Zealand<< . This 26 year old"
+ },
+ {
+  "feature": 21010,
+  "group": "real",
+  "says": "references to monetary amounts",
+  "fires": 1,
+  "quarter": 2,
+  "text": ", during which time the high definition DVDs, if the price is kept at >> a<<  reasonable level, will prosper"
+ },
+ {
+  "feature": 16644,
+  "group": "real",
+  "says": "terms related to reversing or undoing actions or processes",
+  "fires": 1,
+  "quarter": 4,
+  "text": "ification of tuber carbohydrate metabolism by the tuber-specific expression of a yeast in >>vert<< ase targeted to the cyt"
+ },
+ {
+  "feature": 20886,
+  "group": "swapped",
+  "says": "measurements including lengths, distances, and heights specified in various units",
+  "fires": 1,
+  "quarter": 2,
+  "text": " love, as a wife who considers herself a \"good woman\" agonizing >>ly<<  finds out about her husband"
+ },
+ {
+  "feature": 3922,
+  "group": "swapped",
+  "says": "proper names of people or places",
+  "fires": 1,
+  "quarter": 3,
+  "text": "hanol-inducible promoters. Using these promoters, high-level >> heter<< ologous gene"
+ },
+ {
+  "feature": 21010,
+  "group": "real",
+  "says": "references to monetary amounts",
+  "fires": 1,
+  "quarter": 1,
+  "text": "\nSecondly,  Is it possible to store more than 1 polygon in >> a<<  single SqlGeometry"
+ },
+ {
+  "feature": 21894,
+  "group": "swapped",
+  "says": "words related to motion or movement",
+  "fires": 1,
+  "quarter": 1,
+  "text": " reflection mirrors for the Stokes wavelength have been used to generate near-inf >>rared<<  and eye safe spectral region"
+ },
+ {
+  "feature": 23107,
+  "group": "real",
+  "says": "references to gender differences, specifically focusing on boys",
+  "fires": 0,
+  "quarter": 0,
+  "text": " sample to determine parameter values for that sample.\n(This specification occasionally makes >> reference<<  to prior published documents."
+ },
+ {
+  "feature": 7168,
+  "group": "real",
+  "says": "words related to hiking trails",
+  "fires": 1,
+  "quarter": 3,
+  "text": "ighbor level repulsion. The second timescale sets in when the light >> cone<<  has traversed the subsystem"
+ },
+ {
+  "feature": 24462,
+  "group": "real",
+  "says": "numerical data and statistics",
+  "fires": 0,
+  "quarter": 0,
+  "text": " (I assume) typically associate with the sport of gliding.I first >> started<<  learning to fly just as"
+ },
+ {
+  "feature": 3299,
+  "group": "swapped",
+  "says": "phrases describing strong and clear contrasts",
+  "fires": 1,
+  "quarter": 1,
+  "text": "TA), a great deal of national attention has been directed to problems in environmental >> health<<  and environmental quality at the"
+ },
+ {
+  "feature": 18063,
+  "group": "real",
+  "says": "titles or positions within a company along with the word \"senior\" or \"managing\"",
+  "fires": 1,
+  "quarter": 2,
+  "text": " or federal law from operating within the city limits,\" said Keith Baker, director >> of<<  planning and community development."
+ },
+ {
+  "feature": 20886,
+  "group": "swapped",
+  "says": "measurements including lengths, distances, and heights specified in various units",
+  "fires": 0,
+  "quarter": 0,
+  "text": " sex ratio ranging from 2:1 in children aged 0--14 years to >> 3<< ,5:1 between"
+ },
+ {
+  "feature": 21010,
+  "group": "real",
+  "says": "references to monetary amounts",
+  "fires": 0,
+  "quarter": 0,
+  "text": " on her honeymoon in South Africa after the taxi in which she and her >> husband<<  were travelling was hijacked."
+ },
+ {
+  "feature": 11478,
+  "group": "real",
+  "says": "texts discussing roles or actions of individuals in different contexts",
+  "fires": 0,
+  "quarter": 0,
+  "text": " to the mid-1980s \u2014 was arrested in California, officials said Wednesday >>.<< \n\nJoseph James De"
+ },
+ {
+  "feature": 9938,
+  "group": "swapped",
+  "says": "descriptions of actions currently in progress",
+  "fires": 0,
+  "quarter": 0,
+  "text": " languages in use by AWS customers, and we are committed to supporting Java and >> keeping<<  it free. Many of"
+ },
+ {
+  "feature": 13068,
+  "group": "real",
+  "says": "place names or geographical locations",
+  "fires": 0,
+  "quarter": 0,
+  "text": " to each of the depressed plural keys, and musical sounds at pitches designated by >> the<<  depressed keys are generated with"
+ },
+ {
+  "feature": 9938,
+  "group": "swapped",
+  "says": "descriptions of actions currently in progress",
+  "fires": 1,
+  "quarter": 3,
+  "text": " You may obtain a copy of the License at\n *\n *   >> <<   http://www."
+ },
+ {
+  "feature": 22862,
+  "group": "real",
+  "says": "names of people and positions in political contexts",
+  "fires": 1,
+  "quarter": 4,
+  "text": "iff-Appellant,v.Harold T. DANIEL >>,<<  etc., et al.,"
+ },
+ {
+  "feature": 23107,
+  "group": "real",
+  "says": "references to gender differences, specifically focusing on boys",
+  "fires": 1,
+  "quarter": 4,
+  "text": "\nAs many of you know, we're expecting our third child (first >> boy<< !) in late March."
+ },
+ {
+  "feature": 22301,
+  "group": "swapped",
+  "says": "instances where the text formatting is not standard text, such as special characters or formatting markers",
+  "fires": 1,
+  "quarter": 3,
+  "text": " the GNU Lesser General Public\n * License as published by the Free Software >> Foundation<< ; either\n * version"
+ },
+ {
+  "feature": 17714,
+  "group": "real",
+  "says": "terms related to legal and familial relationships",
+  "fires": 1,
+  "quarter": 4,
+  "text": " at producing more yield over time. Agriculture is vital to feeding the world population >> and<<  is a key component to"
+ },
+ {
+  "feature": 3838,
+  "group": "real",
+  "says": "mentions of the length of written works in terms of pages",
+  "fires": 0,
+  "quarter": 0,
+  "text": " of a neuroendocrine-immune mediator in therapy. We review the >> role<<  of VIP in 2,"
+ },
+ {
+  "feature": 20488,
+  "group": "swapped",
+  "says": "URLs or web links containing 'co'",
+  "fires": 0,
+  "quarter": 0,
+  "text": " with a carcass layer 6 and a belt layer 7 as reinforcing components including >> cords<<  to become a tire T"
+ },
+ {
+  "feature": 24306,
+  "group": "swapped",
+  "says": "event locations and times",
+  "fires": 1,
+  "quarter": 2,
+  "text": "\u00e4stare) Dan Frykman and his wife Emy (n >>\u00e9e<<  Forsgr\u00e9n). He"
+ },
+ {
+  "feature": 17714,
+  "group": "real",
+  "says": "terms related to legal and familial relationships",
+  "fires": 0,
+  "quarter": 0,
+  "text": " a gladiatorial adventure, set in wondrously imagined vision of ancient >> Greece<< . With deep exploration and"
+ },
+ {
+  "feature": 3838,
+  "group": "real",
+  "says": "mentions of the length of written works in terms of pages",
+  "fires": 1,
+  "quarter": 2,
+  "text": " a backend problem on WordPress. Sorry. NASA just released a cool new map >> of<<  the world\u2019s"
+ },
+ {
+  "feature": 19992,
+  "group": "real",
+  "says": "United States Senators",
+  "fires": 0,
+  "quarter": 0,
+  "text": "Reliable Irrigation Valves\n\nFrom Residential to Commercial, low >> or<<  high flow, low pressure"
+ },
+ {
+  "feature": 2943,
+  "group": "swapped",
+  "says": "phrases related to specific geographical locations",
+  "fires": 0,
+  "quarter": 0,
+  "text": "      this.keyState = {};\n   >> <<      this"
+ },
+ {
+  "feature": 22862,
+  "group": "real",
+  "says": "names of people and positions in political contexts",
+  "fires": 1,
+  "quarter": 2,
+  "text": " San Francisco, Cal., for appellant.\nLloyd H. Burke >>,<<  U.S. At"
+ },
+ {
+  "feature": 24462,
+  "group": "real",
+  "says": "numerical data and statistics",
+  "fires": 1,
+  "quarter": 1,
+  "text": "<|endoftext|>Trans >>l<< ational repression of human matrix"
+ },
+ {
+  "feature": 23583,
+  "group": "swapped",
+  "says": "proper nouns related to individuals or organizations",
+  "fires": 1,
+  "quarter": 3,
+  "text": " source of which seems to be early listings on the Mexican version of Amazon. >> This<<  pretty much breaks the street"
+ },
+ {
+  "feature": 21010,
+  "group": "real",
+  "says": "references to monetary amounts",
+  "fires": 0,
+  "quarter": 0,
+  "text": " two presentations are followed by Volume 1 \u2013 the workshop report, Volume 2 \u2013 >> the<<  presentations from day one of"
+ },
+ {
+  "feature": 11216,
+  "group": "swapped",
+  "says": "government agencies and regulatory bodies",
+  "fires": 0,
+  "quarter": 0,
+  "text": " (Woman's Hour album)\n\nConversations is the debut album >> by<<  London-based group Woman"
+ },
+ {
+  "feature": 20488,
+  "group": "swapped",
+  "says": "URLs or web links containing 'co'",
+  "fires": 0,
+  "quarter": 0,
+  "text": "ootic haemorrhagic disease virus (EHDV) and >> blu<< etongue virus ("
+ },
+ {
+  "feature": 11216,
+  "group": "swapped",
+  "says": "government agencies and regulatory bodies",
+  "fires": 0,
+  "quarter": 0,
+  "text": "alog/product')\n           >> <<  ->setStoreId("
+ },
+ {
+  "feature": 19545,
+  "group": "swapped",
+  "says": "technical details and specifications",
+  "fires": 0,
+  "quarter": 0,
+  "text": ".\nOn smaller jobs, and especially at higher elevations where access to >> a<<  floor level supply is not"
+ },
+ {
+  "feature": 11216,
+  "group": "swapped",
+  "says": "government agencies and regulatory bodies",
+  "fires": 1,
+  "quarter": 4,
+  "text": "or compensate fluctuations of the wheels in the vertical direction perpendicularly with respect to >> a<<  direction of travel of the"
+ },
+ {
+  "feature": 20488,
+  "group": "swapped",
+  "says": "URLs or web links containing 'co'",
+  "fires": 0,
+  "quarter": 0,
+  "text": " In the 2004 tournament, Greg Raymer, an amateur and lawyer, won >> the<<  event and $5 million"
+ },
+ {
+  "feature": 19992,
+  "group": "real",
+  "says": "United States Senators",
+  "fires": 1,
+  "quarter": 4,
+  "text": ", also exhibit increased susceptibility to carcinogenesis by ultraviolet radiation (UVR). >> Sen<< car and CD-1"
+ },
+ {
+  "feature": 11770,
+  "group": "real",
+  "says": "the word \"all.\"",
+  "fires": 1,
+  "quarter": 1,
+  "text": "<|endoftext|>//\n//  Deprecated.swift\n// >> <<  RxDataSources\n//"
+ },
+ {
+  "feature": 11216,
+  "group": "swapped",
+  "says": "government agencies and regulatory bodies",
+  "fires": 1,
+  "quarter": 2,
+  "text": " properties. Variants of tPA were found that had reduced activity with respect >> to<<  each tested property; in"
+ },
+ {
+  "feature": 20488,
+  "group": "swapped",
+  "says": "URLs or web links containing 'co'",
+  "fires": 1,
+  "quarter": 2,
+  "text": " stock price is $20.\n\nb. The company\u2019s >> dividend<<  yield 5 years from now"
+ },
+ {
+  "feature": 23827,
+  "group": "real",
+  "says": "references to the brand \"Cadbury\"",
+  "fires": 1,
+  "quarter": 4,
+  "text": " for internal medicine trainees designed to change prescribing practices while addressing ACGME >> compet<< encies. Pretest,"
+ },
+ {
+  "feature": 20781,
+  "group": "real",
+  "says": "words related to magic or fantasy",
+  "fires": 0,
+  "quarter": 0,
+  "text": " participating in the strength of the network, mainly hydrogen bonding and electrostatic interactions >>,<<  are sensitive to the pH"
+ },
+ {
+  "feature": 3922,
+  "group": "swapped",
+  "says": "proper names of people or places",
+  "fires": 0,
+  "quarter": 0,
+  "text": " that Joomla components have bits and pieces scattered all over the place. >> <<  What is the best way"
+ },
+ {
+  "feature": 6700,
+  "group": "swapped",
+  "says": "references to a single-payer healthcare system",
+  "fires": 0,
+  "quarter": 0,
+  "text": " tested in a similar way. The values of P0.1 obtained during >> room<<  air breathing at rest in"
+ },
+ {
+  "feature": 3299,
+  "group": "swapped",
+  "says": "phrases describing strong and clear contrasts",
+  "fires": 0,
+  "quarter": 0,
+  "text": "1)$ Institut de Math\u00e9matiques de Toulouse, >> Univers<< it\u00e9 Toulouse 3"
+ },
+ {
+  "feature": 12407,
+  "group": "swapped",
+  "says": "words related to the publishing and dissemination of information",
+  "fires": 1,
+  "quarter": 2,
+  "text": " guidelines that have been adopted in more than 40 states, on Twitter. C >>.<< K., who has two"
+ },
+ {
+  "feature": 8494,
+  "group": "real",
+  "says": "legal and legislative terms and references",
+  "fires": 0,
+  "quarter": 0,
+  "text": " in their ability to recover Na/K transport capacity during a 72 h low >> (<< K) treatment. Tr"
+ },
+ {
+  "feature": 24476,
+  "group": "swapped",
+  "says": "words related to environmental issues",
+  "fires": 0,
+  "quarter": 0,
+  "text": "\n\nWednesday, April 6, 2011\n\nNATO isn't doing >> enough<<  for Libya\n\n\ufffd"
+ },
+ {
+  "feature": 20781,
+  "group": "real",
+  "says": "words related to magic or fantasy",
+  "fires": 0,
+  "quarter": 0,
+  "text": "query and Asynchronous Methods in popup.html\n\nI'm playing around >> with<<  building chrome extensions. I"
+ },
+ {
+  "feature": 9938,
+  "group": "swapped",
+  "says": "descriptions of actions currently in progress",
+  "fires": 1,
+  "quarter": 4,
+  "text": " for the Nest Cam Indoor Wi-Fi with the reader 6 ft from >> the<<  camera. The lowest average"
+ },
+ {
+  "feature": 12407,
+  "group": "swapped",
+  "says": "words related to the publishing and dissemination of information",
+  "fires": 1,
+  "quarter": 4,
+  "text": "********************************************************************** \n*\n* This file is part of Card >>pe<< ek, the smart card"
+ },
+ {
+  "feature": 20781,
+  "group": "real",
+  "says": "words related to magic or fantasy",
+  "fires": 0,
+  "quarter": 0,
+  "text": " wrinkles, or fine lines, aging is inevitable. The question then, is >> what<<  can you do about these"
+ },
+ {
+  "feature": 22862,
+  "group": "real",
+  "says": "names of people and positions in political contexts",
+  "fires": 0,
+  "quarter": 0,
+  "text": " of Goma they captured this\nweek.\n\nThe appeal came from >> heads<<  of state of the central"
+ },
+ {
+  "feature": 22301,
+  "group": "swapped",
+  "says": "instances where the text formatting is not standard text, such as special characters or formatting markers",
+  "fires": 1,
+  "quarter": 2,
+  "text": " Vladimir Putin and US President Barack Obama have ordered the chiefs of their respective security >> agencies<<  to find a way out"
+ },
+ {
+  "feature": 24476,
+  "group": "swapped",
+  "says": "words related to environmental issues",
+  "fires": 0,
+  "quarter": 0,
+  "text": " Starting with Millennials, car-service apps can jumpstart carpooling, >> redef<< ine ride-sharing and"
+ },
+ {
+  "feature": 13068,
+  "group": "real",
+  "says": "place names or geographical locations",
+  "fires": 0,
+  "quarter": 0,
+  "text": " of their symptoms during allergy season.\n\nPartam Manalai of >> the<<  University of Maryland School of"
+ },
+ {
+  "feature": 19555,
+  "group": "swapped",
+  "says": "references to the sports team \"Wolfpack\"",
+  "fires": 0,
+  "quarter": 0,
+  "text": " 4. A glass seal 32 is employed to integrally cover connections between >> the<<  LED bare chip 31 and"
+ },
+ {
+  "feature": 9938,
+  "group": "swapped",
+  "says": "descriptions of actions currently in progress",
+  "fires": 0,
+  "quarter": 0,
+  "text": " Questions\n\nWhere do I find a complete list of what's exactly in >> these<<  kits?\n\nJust"
+ },
+ {
+  "feature": 20488,
+  "group": "swapped",
+  "says": "URLs or web links containing 'co'",
+  "fires": 1,
+  "quarter": 1,
+  "text": " LAL, Appellant.\nCommonwealth Court of Pennsylvania.\n >>Sub<< mitted on Briefs June"
+ },
+ {
+  "feature": 19992,
+  "group": "real",
+  "says": "United States Senators",
+  "fires": 1,
+  "quarter": 3,
+  "text": "\ufffd\u7684 0.9.41\n\u7248\u3002\u8fd9\u4e2a\u7248 >>\ufffd<< \ufffd\u4e0d\u4ec5\ufffd"
+ },
+ {
+  "feature": 24462,
+  "group": "real",
+  "says": "numerical data and statistics",
+  "fires": 1,
+  "quarter": 2,
+  "text": "(o) wrt o?\n-2007\nWhat is the third >> derivative<<  of 854*p"
+ },
+ {
+  "feature": 17714,
+  "group": "real",
+  "says": "terms related to legal and familial relationships",
+  "fires": 1,
+  "quarter": 1,
+  "text": "We have studied the application of specimen pooling to DNA from case-parent >> tri<< ads when the genotyp"
+ },
+ {
+  "feature": 21894,
+  "group": "swapped",
+  "says": "words related to motion or movement",
+  "fires": 0,
+  "quarter": 0,
+  "text": " does not preclude assertion of issues of claim preclusion, issue preclusion, >> judicial<<  estoppel, law"
+ },
+ {
+  "feature": 49,
+  "group": "real",
+  "says": "economic terms related to prices and cost",
+  "fires": 0,
+  "quarter": 0,
+  "text": " time. The reduction in assay time was accomplished by reducing the DNA extraction time >> to<<  2 h and using the"
+ },
+ {
+  "feature": 3922,
+  "group": "swapped",
+  "says": "proper names of people or places",
+  "fires": 1,
+  "quarter": 4,
+  "text": "\n75157 - United States of America\n\nAbout Me:\n\n >>Single<<  brew coffee makers were invented"
+ },
+ {
+  "feature": 10627,
+  "group": "real",
+  "says": "height and weight measurements of individuals",
+  "fires": 1,
+  "quarter": 3,
+  "text": "<|endoftext|>\n592 So.2d >> 210<<  (1991)\nEx"
+ },
+ {
+  "feature": 19545,
+  "group": "swapped",
+  "says": "technical details and specifications",
+  "fires": 0,
+  "quarter": 0,
+  "text": "         IN THE SUPERIOR COURT\n  >> <<      "
+ },
+ {
+  "feature": 21894,
+  "group": "swapped",
+  "says": "words related to motion or movement",
+  "fires": 1,
+  "quarter": 2,
+  "text": "<|endoftext|>Social deprivation and primary hyperpar >>athy<< roidism.\nTo"
+ },
+ {
+  "feature": 20886,
+  "group": "swapped",
+  "says": "measurements including lengths, distances, and heights specified in various units",
+  "fires": 1,
+  "quarter": 4,
+  "text": "<|endoftext|>The Great Famine of the 1990s changed North Korean society so >> profoundly<<  that we are still trying"
+ },
+ {
+  "feature": 20781,
+  "group": "real",
+  "says": "words related to magic or fantasy",
+  "fires": 0,
+  "quarter": 0,
+  "text": " residual venue-related differences and within-athlete variability between races within clusters >> spanning<<  ~8 d were determined"
+ },
+ {
+  "feature": 12623,
+  "group": "swapped",
+  "says": "information related to global sea level rise, climate change, and atmospheric conditions",
+  "fires": 1,
+  "quarter": 4,
+  "text": ". Can someone explain to me what Android is? I've kinda been living >> in<<  a cave (not literally"
+ },
+ {
+  "feature": 22862,
+  "group": "real",
+  "says": "names of people and positions in political contexts",
+  "fires": 1,
+  "quarter": 1,
+  "text": " an alternative to fiat currencies. In a previous article on Crypthor >>,<<  we discussed the rise of"
+ },
+ {
+  "feature": 11478,
+  "group": "real",
+  "says": "texts discussing roles or actions of individuals in different contexts",
+  "fires": 0,
+  "quarter": 0,
+  "text": "lr_default',\n      'type': 'exec >>utable<< ',\n   "
+ },
+ {
+  "feature": 11770,
+  "group": "real",
+  "says": "the word \"all.\"",
+  "fires": 0,
+  "quarter": 0,
+  "text": "\n\nA Republican-backed plan to privatize Pennsylvania's 600 state- >>operated<<  liquor stores won historic support"
+ },
+ {
+  "feature": 24306,
+  "group": "swapped",
+  "says": "event locations and times",
+  "fires": 0,
+  "quarter": 0,
+  "text": "iroler Kleinstadt Imst einen Gewaltexz >>ess<<  gegen Austro"
+ },
+ {
+  "feature": 13068,
+  "group": "real",
+  "says": "place names or geographical locations",
+  "fires": 1,
+  "quarter": 1,
+  "text": " Cluster, Force Sync\n\nI have three servers in a multi-master >> Gal<< era cluster.  I"
+ },
+ {
+  "feature": 24462,
+  "group": "real",
+  "says": "numerical data and statistics",
+  "fires": 1,
+  "quarter": 4,
+  "text": "\nGet vocabulary list in Galago\n\nI am using Galago retrieval >> tool<< kit (a part of"
+ },
+ {
+  "feature": 10627,
+  "group": "real",
+  "says": "height and weight measurements of individuals",
+  "fires": 1,
+  "quarter": 1,
+  "text": " video posted on social media is sparking a debate. An employee at the 7 >>-<< eleven on Grat"
+ },
+ {
+  "feature": 2943,
+  "group": "swapped",
+  "says": "phrases related to specific geographical locations",
+  "fires": 1,
+  "quarter": 3,
+  "text": " of the industry.\n\nWe are committed to being your best vendor. >> That<<  means we will continue to"
+ },
+ {
+  "feature": 24306,
+  "group": "swapped",
+  "says": "event locations and times",
+  "fires": 0,
+  "quarter": 0,
+  "text": " of Ginkgo biloba in reducing symptoms of decline in mental function. >>\n<< The Chinese tree Gink"
+ },
+ {
+  "feature": 2943,
+  "group": "swapped",
+  "says": "phrases related to specific geographical locations",
+  "fires": 0,
+  "quarter": 0,
+  "text": " lactate dehydrogenase (LDH) activity and isoenzyme pattern >> was<<  studied in the lungs,"
+ },
+ {
+  "feature": 24476,
+  "group": "swapped",
+  "says": "words related to environmental issues",
+  "fires": 0,
+  "quarter": 0,
+  "text": " and G on weight gain of primates during the pubertal growth period. >>\n<< A double-blind study"
+ },
+ {
+  "feature": 15703,
+  "group": "swapped",
+  "says": "words related to military actions and strategies",
+  "fires": 1,
+  "quarter": 3,
+  "text": "oxy-1-azetidinyl) quinolines as potent >> and<<  selective PDE10A"
+ },
+ {
+  "feature": 3922,
+  "group": "swapped",
+  "says": "proper names of people or places",
+  "fires": 0,
+  "quarter": 0,
+  "text": "147146 + 96020.9147. Let i = 146 - z >>.<<  Round i to five d"
+ },
+ {
+  "feature": 23827,
+  "group": "real",
+  "says": "references to the brand \"Cadbury\"",
+  "fires": 0,
+  "quarter": 0,
+  "text": "util/util')\n\nrouter.get('/', (req >>,<<  res) => {\n"
+ },
+ {
+  "feature": 2591,
+  "group": "real",
+  "says": "phrases containing the sequence \"gu\"",
+  "fires": 1,
+  "quarter": 2,
+  "text": " house frame, made of the highest quality tier 90 plastic. Its sleek, >> wra<< paround style is highly"
+ },
+ {
+  "feature": 19555,
+  "group": "swapped",
+  "says": "references to the sports team \"Wolfpack\"",
+  "fires": 1,
+  "quarter": 4,
+  "text": " being allowed in the traineeship I need to make a small program which >> displays<<  my programming skills in \""
+ },
+ {
+  "feature": 23827,
+  "group": "real",
+  "says": "references to the brand \"Cadbury\"",
+  "fires": 1,
+  "quarter": 1,
+  "text": "adavia 2010-2011\n  Palestino 2011\u20132012\n  Ind >>epend<< iente Rivad"
+ },
+ {
+  "feature": 9938,
+  "group": "swapped",
+  "says": "descriptions of actions currently in progress",
+  "fires": 0,
+  "quarter": 0,
+  "text": " THE THIRD CIRCUIT\n        >> <<      "
+ },
+ {
+  "feature": 23583,
+  "group": "swapped",
+  "says": "proper nouns related to individuals or organizations",
+  "fires": 0,
+  "quarter": 0,
+  "text": " for how long I had been looking for a perfect stripped T, looked around >> online<<  stores, visited the malls"
+ },
+ {
+  "feature": 23107,
+  "group": "real",
+  "says": "references to gender differences, specifically focusing on boys",
+  "fires": 1,
+  "quarter": 3,
+  "text": ", Kerala, involving 267 cases and 895 controls. Risk factors studied in >> males<<  were pan (betel"
+ },
+ {
+  "feature": 10627,
+  "group": "real",
+  "says": "height and weight measurements of individuals",
+  "fires": 0,
+  "quarter": 0,
+  "text": " are gram-positive cocci, gram-negative bacilli, and >> gram<< -positive bacilli"
+ },
+ {
+  "feature": 6700,
+  "group": "swapped",
+  "says": "references to a single-payer healthcare system",
+  "fires": 1,
+  "quarter": 4,
+  "text": " of diaphragmatic eventration vary from asymptomatic, mild >> gastrointestinal<<  disease to life-threatening"
+ },
+ {
+  "feature": 18063,
+  "group": "real",
+  "says": "titles or positions within a company along with the word \"senior\" or \"managing\"",
+  "fires": 1,
+  "quarter": 3,
+  "text": " Lou Gehrig\u2018s disease), now serves as the university\u2019 >>s<<  president of baseball operations."
+ },
+ {
+  "feature": 13068,
+  "group": "real",
+  "says": "place names or geographical locations",
+  "fires": 1,
+  "quarter": 3,
+  "text": " be installing new traffic signals, pedestrian controls and fiber-optic infrastructure on >> New<<  York State roadways located"
+ },
+ {
+  "feature": 22636,
+  "group": "real",
+  "says": "phrases related to formal statements or declarations",
+  "fires": 1,
+  "quarter": 2,
+  "text": " 17 people Tuesday. The AP reported that eight suspected militants were among the dead >> in<<  a separate strike in North"
+ },
+ {
+  "feature": 8494,
+  "group": "real",
+  "says": "legal and legislative terms and references",
+  "fires": 1,
+  "quarter": 4,
+  "text": "<|endoftext|>636 F.2 >>d<<  761\n205 U"
+ },
+ {
+  "feature": 10627,
+  "group": "real",
+  "says": "height and weight measurements of individuals",
+  "fires": 0,
+  "quarter": 0,
+  "text": "\n\nyes, very easy in the logs, look at a sample line >>\n<< INFO: [core0"
+ },
+ {
+  "feature": 3299,
+  "group": "swapped",
+  "says": "phrases describing strong and clear contrasts",
+  "fires": 0,
+  "quarter": 0,
+  "text": "\n#include <errno.h>\n#include \"bio >>_<< lcl.h\""
+ },
+ {
+  "feature": 24306,
+  "group": "swapped",
+  "says": "event locations and times",
+  "fires": 0,
+  "quarter": 0,
+  "text": " firm was founded in 1997 by Robert J. Wise Jr., who has 20 >> years<< \nof experience in the"
+ },
+ {
+  "feature": 15703,
+  "group": "swapped",
+  "says": "words related to military actions and strategies",
+  "fires": 1,
+  "quarter": 1,
+  "text": " 2005-2008 Sammi Williams (http://www.oriontransfer. >>co<< .nz, sammi"
+ },
+ {
+  "feature": 20781,
+  "group": "real",
+  "says": "words related to magic or fantasy",
+  "fires": 1,
+  "quarter": 4,
+  "text": "Roles of Ca2+ and protein kinase C in regulation of prost >>ag<< landin E2 release"
+ },
+ {
+  "feature": 21010,
+  "group": "real",
+  "says": "references to monetary amounts",
+  "fires": 0,
+  "quarter": 0,
+  "text": "\u2019s controversial comments about gays and African-Americans\n\nA record >>-<< setting reality show appears to"
+ },
+ {
+  "feature": 19555,
+  "group": "swapped",
+  "says": "references to the sports team \"Wolfpack\"",
+  "fires": 0,
+  "quarter": 0,
+  "text": " is directed by Jeff Celentano with a screenplay written by Vincent Campan >>ella<< . The film was showcased"
+ },
+ {
+  "feature": 12623,
+  "group": "swapped",
+  "says": "information related to global sea level rise, climate change, and atmospheric conditions",
+  "fires": 0,
+  "quarter": 0,
+  "text": " Lost Children\n\nBuddha's Lost Children is a 2006 documentary film >> by<<  Dutch director Mark Verker"
+ },
+ {
+  "feature": 6700,
+  "group": "swapped",
+  "says": "references to a single-payer healthcare system",
+  "fires": 1,
+  "quarter": 3,
+  "text": "\" encoding=\"utf-8\"?>\n<android.support.con >>str<< aint.Constraint"
+ },
+ {
+  "feature": 21010,
+  "group": "real",
+  "says": "references to monetary amounts",
+  "fires": 1,
+  "quarter": 3,
+  "text": "scar Hijuelos talked about his book, Thoughts Without Cigarettes: >> A<<  Memoir, in conversation"
+ },
+ {
+  "feature": 23449,
+  "group": "swapped",
+  "says": "specific versions of JavaScript (ES5, ES9, ES8, ES6, ES7) in text",
+  "fires": 1,
+  "quarter": 4,
+  "text": "<|endoftext|>Objective\n >>========<< =\n\nReduction"
+ },
+ {
+  "feature": 20781,
+  "group": "real",
+  "says": "words related to magic or fantasy",
+  "fires": 1,
+  "quarter": 3,
+  "text": "<|endoftext|>\u00ddaz >>g<< uly Hojageld"
+ },
+ {
+  "feature": 17714,
+  "group": "real",
+  "says": "terms related to legal and familial relationships",
+  "fires": 0,
+  "quarter": 0,
+  "text": " Chinese hamster ovary cell line that was stably transfected with >> both<<  the NK(3)"
+ },
+ {
+  "feature": 11478,
+  "group": "real",
+  "says": "texts discussing roles or actions of individuals in different contexts",
+  "fires": 1,
+  "quarter": 1,
+  "text": "<|endoftext|>Effect of protein nutrition >> on<<  the mRNA content of insulin"
+ },
+ {
+  "feature": 22862,
+  "group": "real",
+  "says": "names of people and positions in political contexts",
+  "fires": 1,
+  "quarter": 3,
+  "text": " the highlands of New Guinea, the gorgeously reckless Peregrine Fisher >>,<<  played by Geraldine H"
+ },
+ {
+  "feature": 3838,
+  "group": "real",
+  "says": "mentions of the length of written works in terms of pages",
+  "fires": 0,
+  "quarter": 0,
+  "text": ", manage meetings, appointments, and other aspects of their every day lives, >> listen<<  to music and watch videos"
+ },
+ {
+  "feature": 24306,
+  "group": "swapped",
+  "says": "event locations and times",
+  "fires": 0,
+  "quarter": 0,
+  "text": ": a public database of identifications for protein MALDI MS imaging. >>\n<< The clinical application of mass"
+ },
+ {
+  "feature": 12407,
+  "group": "swapped",
+  "says": "words related to the publishing and dissemination of information",
+  "fires": 0,
+  "quarter": 0,
+  "text": " this latest action will prohibit support for it on any of the US firm's >> services<< .\n\nIt said"
+ },
+ {
+  "feature": 15703,
+  "group": "swapped",
+  "says": "words related to military actions and strategies",
+  "fires": 0,
+  "quarter": 0,
+  "text": " stove top in a Dutch oven, or on your counter in a slow- >>cook<< er.\n\nTime"
+ },
+ {
+  "feature": 3299,
+  "group": "swapped",
+  "says": "phrases describing strong and clear contrasts",
+  "fires": 1,
+  "quarter": 3,
+  "text": "On this page\n\nFeature story - August 3, 2009\n\nGreen >>peace<<  Canada is pleased to announce"
+ },
+ {
+  "feature": 18063,
+  "group": "real",
+  "says": "titles or positions within a company along with the word \"senior\" or \"managing\"",
+  "fires": 0,
+  "quarter": 0,
+  "text": "\ufffds leash made me embarrassed anyway. I tugged on the leash and >> finally<<  Spike minded me, coming"
+ },
+ {
+  "feature": 16644,
+  "group": "real",
+  "says": "terms related to reversing or undoing actions or processes",
+  "fires": 1,
+  "quarter": 2,
+  "text": "<|endoftext|>Q:\n\nUsing >> query<< Selector exclude elements whose"
+ },
+ {
+  "feature": 11216,
+  "group": "swapped",
+  "says": "government agencies and regulatory bodies",
+  "fires": 1,
+  "quarter": 3,
+  "text": " the deck of the Samho Jewelry, which was captured by pirates on >> Jan<< . 15. Commandos"
+ },
+ {
+  "feature": 11770,
+  "group": "real",
+  "says": "the word \"all.\"",
+  "fires": 0,
+  "quarter": 0,
+  "text": " it marks a formidable setback to anti-Brexit campaigners who had hoped to secure >> Labour<< \u2019s support in"
+ },
+ {
+  "feature": 24476,
+  "group": "swapped",
+  "says": "words related to environmental issues",
+  "fires": 1,
+  "quarter": 2,
+  "text": " CIES Observatory \u2013 a football think tank based in Switzerland.\n\nC >>IES<<  place United\u2019s"
+ },
+ {
+  "feature": 2591,
+  "group": "real",
+  "says": "phrases containing the sequence \"gu\"",
+  "fires": 0,
+  "quarter": 0,
+  "text": " world, Crocodiles rules the Earth about 20 million years after the dinosaurs >> appeared<< . After that, in"
+ },
+ {
+  "feature": 9938,
+  "group": "swapped",
+  "says": "descriptions of actions currently in progress",
+  "fires": 0,
+  "quarter": 0,
+  "text": " of smooth muscle alpha-actin.\nPrevious studies demonstrated that angiot >>ens<< in II (Ang II"
+ },
+ {
+  "feature": 23107,
+  "group": "real",
+  "says": "references to gender differences, specifically focusing on boys",
+  "fires": 1,
+  "quarter": 2,
+  "text": "<|endoftext|>A father and a >> son<<  say they saw a group"
+ },
+ {
+  "feature": 23449,
+  "group": "swapped",
+  "says": "specific versions of JavaScript (ES5, ES9, ES8, ES6, ES7) in text",
+  "fires": 1,
+  "quarter": 2,
+  "text": " to ODF files, and also allow translation of documents between Microsoft's binary >> (.<< doc, .xls"
+ },
+ {
+  "feature": 24476,
+  "group": "swapped",
+  "says": "words related to environmental issues",
+  "fires": 0,
+  "quarter": 0,
+  "text": " omnivores, they can't digest it properly, and even if they >> could<< , they can't convert"
+ },
+ {
+  "feature": 24306,
+  "group": "swapped",
+  "says": "event locations and times",
+  "fires": 1,
+  "quarter": 4,
+  "text": " of jumping on the bandwagon, here is my own take on the subject ( >>or<<  rather, take two -"
+ },
+ {
+  "feature": 23449,
+  "group": "swapped",
+  "says": "specific versions of JavaScript (ES5, ES9, ES8, ES6, ES7) in text",
+  "fires": 1,
+  "quarter": 3,
+  "text": " ((UISlider*)csView);\n}\n\n//================================================================ >>========<< ===\n#prag"
+ },
+ {
+  "feature": 8222,
+  "group": "swapped",
+  "says": "descriptive phrases or clauses introduced by words such as 'which', 'that', and 'and'",
+  "fires": 0,
+  "quarter": 0,
+  "text": " performed to evaluate statistical significance between the variables, and the level of significance was >> P<< <0.05."
+ },
+ {
+  "feature": 2943,
+  "group": "swapped",
+  "says": "phrases related to specific geographical locations",
+  "fires": 1,
+  "quarter": 4,
+  "text": ". Denel, USNR, in command.\n\nService history\n >>She<< "
+ },
+ {
+  "feature": 23827,
+  "group": "real",
+  "says": "references to the brand \"Cadbury\"",
+  "fires": 0,
+  "quarter": 0,
+  "text": " its retroperitoneal position, asociated organs and vascular injuries are almost >> always<<  present, which along with"
+ },
+ {
+  "feature": 8494,
+  "group": "real",
+  "says": "legal and legislative terms and references",
+  "fires": 1,
+  "quarter": 3,
+  "text": " behind it. Until I strapped one to my face, with an Oculus Rift >>-<< like head mask.\n"
+ },
+ {
+  "feature": 6700,
+  "group": "swapped",
+  "says": "references to a single-payer healthcare system",
+  "fires": 1,
+  "quarter": 2,
+  "text": "\ufffd\u9047\u5230\u7684\u95ee\u9898\u3002\n\n## >> \ufffd<< \ufffd\ufffd\u5f55\n"
+ },
+ {
+  "feature": 22301,
+  "group": "swapped",
+  "says": "instances where the text formatting is not standard text, such as special characters or formatting markers",
+  "fires": 0,
+  "quarter": 0,
+  "text": ", 2004.\n*1311 *1312 Aitken Irvin >> Berlin<<  & Vrooman,"
+ },
+ {
+  "feature": 11478,
+  "group": "real",
+  "says": "texts discussing roles or actions of individuals in different contexts",
+  "fires": 0,
+  "quarter": 0,
+  "text": " links Donald Trump to Vladimir Putin has reached a fever pitch. But mainstream cable >> news<<  and the Washington intelligents"
+ },
+ {
+  "feature": 20781,
+  "group": "real",
+  "says": "words related to magic or fantasy",
+  "fires": 1,
+  "quarter": 2,
+  "text": "\n *\n * Copyright (C) 2011-2012, Kolab Systems >> AG<< \n *\n * This"
+ },
+ {
+  "feature": 23107,
+  "group": "real",
+  "says": "references to gender differences, specifically focusing on boys",
+  "fires": 0,
+  "quarter": 0,
+  "text": " massage of your choice as a gift.\n\nWe are looking forward to >> seeing<<  you in our SPA"
+ },
+ {
+  "feature": 22636,
+  "group": "real",
+  "says": "phrases related to formal statements or declarations",
+  "fires": 1,
+  "quarter": 3,
+  "text": " Stars is an OK read not recommended both good and bad points will be stated >> in<<  the review\n\n1"
+ },
+ {
+  "feature": 3838,
+  "group": "real",
+  "says": "mentions of the length of written works in terms of pages",
+  "fires": 1,
+  "quarter": 4,
+  "text": " books/events\n\nIn my plan to read The Malazan Book >> of<<  The Fallen, I\ufffd"
+ },
+ {
+  "feature": 11770,
+  "group": "real",
+  "says": "the word \"all.\"",
+  "fires": 1,
+  "quarter": 2,
+  "text": " As a result of the internet\u2019s long memory, we all got >> to<<  watch"
+ }
+]

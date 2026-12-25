@@ -1,0 +1,301 @@
+feature,explanation,firing_rate,strong_match_pct,typical_match_pct,words_when_strong,words_when_typical
+12623,technical details and specifications,0.005518,0.0,5.6,cool | are | through | parents | work | extra,", | - | (space) | a | and | in"
+13781,mentions of individuals named Kevin,0.000275,100.0,0.0,kevin,illus | cuc | kg | will | vince | okin
+1326,"words related to restructuring or rest, possibly in terms of finances or organization",0.000600,100.0,3.5,rest,redist | � | ost | rest | dist | prost
+8484,acronyms related to organizations or programs,0.000597,100.0,3.3,pc,plurality | opath | comp | tc | rn | pg
+16753,comparisons and contrasts between different subjects or objects,0.011408,0.0,4.2,does | pretty | will | upwards | signal | employs,"of | , | in | the | - | a"
+15922,dates in the format Month.Day Year and related calendar events,0.001990,100.0,7.0,.,", | . | of | / | - | d"
+13268,mentions of governmental entities,0.000296,100.0,77.5,state,state | states | gov | nes | - | cons
+9938,"measurements including lengths, distances, and heights specified in various units",0.002881,80.0,12.8,in | ) | . | north | (,"(space) | , | . | in | of | the"
+15617,numerical percentages and statistics,0.001632,100.0,33.3,were | are,are | be | were | is | been | had
+11732,"mentions of the ""World Cup""",0.000429,100.0,2.9,cup | series | championship,. | tournament | election | cup | war | open
+19116,technical and logistical challenges or issues,0.007418,100.0,21.6,"that | , | : | .","(space) | . | , | the | ? | i"
+7157,names of individuals and companies,0.003604,0.0,4.4,fe | buch | sun | t | ring | argent,. | b | m | d | h | l
+16537,phrases related to patents and trademarks,0.001760,100.0,0.0,patent,to | relates | invention | a | . | license
+4563,terms related to technical or specialized jargon and terms,0.001149,0.0,0.0,�,� | $ | @ | * | \ | 2
+9235,proper nouns and names of people and places,0.004786,0.0,0.0,(space),"(space) | { | ( | "" | : | ."
+4579,dates in calendar format,0.000475,100.0,32.2,january | june | october | april | march | december,lic | ense | august | april | july | january
+3107,parts in text where there are multiple periods appearing in sequence,0.000478,100.0,0.0,..,../ | -- | ./ | – | :: | bowel
+20262,"references to the genre or concept of ""rock and roll.""",0.000134,100.0,68.4,rock,rock | rocks | punk | bowie | rocked | classical
+8208,mentions of the religion Islam,0.000072,100.0,0.0,islam | satan | mecca | islamists | lam | muslims,din | islamic | allah | muslims | judaism | ramadan
+17451,"structured sentences and phrases with specific kinds of punctuation marks, like quotes, commas, and periods",0.002876,40.0,24.2,not | may | probably | well | any | to,to | is | be | not | this | it
+23107,"references to gender differences, specifically focusing on boys",0.000291,100.0,0.6,boys,girls | males | females | boy | brothers | ladies
+19723,phrases describing spatial locations or directions,0.002216,100.0,84.8,the,the | a | an | my | his | your
+4815,"references to or mentions of the specific time period ""21st century.""",0.002020,100.0,0.6,21,2011 | 2001 | � | wn | 31 | 001
+10162,possessive pronouns related to ownership or attribution,0.000453,60.0,33.1,the | their | my | its | his | your,the | your | their | my | its | our
+3236,words related to cleaning activities,0.000714,100.0,0.0,cleaning | cleans | cleaned,clean | correction | vac | removal | ying | ification
+23915,sentences ending with a question mark,0.006744,80.0,47.0,". | just | correct | ,",". | , | (space) | and | but | ?"
+2416,"instances where the word ""this"" is used to describe a specific situation or event",0.001117,100.0,61.9,this | that,this | that | these | it | so | as
+22412,terms related to sports offseason,0.000229,20.0,0.0,season | preseason | offseason,summer | endogenous | year | february | season | during
+10819,"locations or addresses, particularly in the United States",0.000742,80.0,3.3,oh | wa | mi | ca | ma | il,"inc | california | new | , | texas | ."
+15471,phrases related to the lack or insufficiency of something,0.003733,0.0,0.9,knowledge | technologies | money | professionals | funding | data,"of | in | . | the | , | for"
+18343,"mentions of durations of time, such as ""a couple of years"" or ""a few weeks""",0.000875,100.0,80.7,a,a | an | some | for | another | the
+3299,words related to environmental issues,0.000458,100.0,0.0,environmental,environment | climate | al | en | green | un
+11593,words related to xenophobia,0.000965,100.0,0.0,xen,xml | kin | gen | epidem | xp | chars
+14226,capital letter followed by 'F',0.000660,100.0,10.4,cf,df | gf | illus | rh | ts | pp
+10361,"phrases related to stereotypes, perceptions, and beliefs",0.002689,0.0,8.1,about | otomy | stereotype | belief | that | misconception,", | that | of | the | to | ."
+20017,mentions of violence in various contexts,0.000271,100.0,0.0,violence,て | る | た | crime | assault | �
+20985,salutations and introductory phrases in letters or messages,0.012403,0.0,2.1,(space),(space) | . | ============ | : | introduction | *
+6700,words related to motion or movement,0.000865,100.0,0.0,ound,oid | � | oidal | ar | umb | form
+18105,phrases related to advertisements prompting the reader to continue reading a story,0.000212,100.0,1.7,continue,</ | head | return | て | に | \
+15630,"instances of the word ""But"" signaling a shift in a statement or argument",0.000493,100.0,14.3,"but | , | however",". | but | , | and | so | despite"
+14506,words or phrases expressing hesitation or reluctance,0.000360,80.0,0.0,shy | reluctant | hesitant | cautious | hesitate,confused | controversial | nervous | stigma | ness | nons
+17083,words related to physical sensations and experiences,0.004596,40.0,15.2,and | on | the | to | a | goes,"and | the | , | a | to | -"
+8535,"proper nouns, likely names and locations",0.005433,20.0,7.9,con | bt | av | ley | 1 | �,import | . | - | b | p | _
+2040,profession or group names,0.001703,20.0,3.5,democrats | shooters | ans | electors | progressives | letes,ers | patients | students | people | footballer | artists
+17979,mentions of specific names or locations,0.013077,20.0,6.4,/ | � | dp | : | in | -,(space) | - | . | � | ( | b
+460,commands and instructions for computer programs and systems,0.005624,100.0,14.8,"/ | ""/ | =/",/ | \ | . | < | * | @
+3056,phrases conveying a condition followed by an alternative outcome or scenario,0.001818,100.0,9.5,it | is | they | you | i | site,the | i | it | to | a | of
+23583,descriptions of actions currently in progress,0.006082,60.0,12.8,"and | are | , | they","and | . | , | i | the | it"
+13068,place names or geographical locations,0.004152,40.0,1.8,saint | c | yellow | kara | salmon | santa,- | and | new | c | e | el
+23273,places or locations mentioned in a text,0.000636,100.0,16.7,place,place | point | location | locations | where | position
+21894,"information related to global sea level rise, climate change, and atmospheric conditions",0.003047,80.0,0.7,sea | ocean | atmospheric | warmed | ozone | clim,blood | $ | changes | serum | world | water
+20488,event locations and times,0.005685,20.0,0.8,date | category | location | time | city | url,"a | _ | - | of | "" | name"
+37,names of people or organizations,0.002344,0.0,0.6,grassley | woodward | westminster | mep | it | charlie,". | , | ( | of | cell | and"
+20050,phrases related to challenges and problems,0.001432,60.0,5.7,problems | problem | challenge | limitations | illusions | hurdle,problem | factor | cause | that | component | factors
+16173,adjectives related to violence or conflict,0.001275,100.0,0.0,bloody | brutal | bitter | brutally | gruesome,(space) | surgical | omy | helial | oscopic | bleeding
+10916,verbal phrases indicating a comparison of quantities,0.001601,80.0,0.3,pped | number | played | eding | outweigh | paced,the | to | than | . | over | with
+7992,"The neuron is looking for the start of a news article with the word ""This""",0.001083,100.0,91.0,this,this | these | enos | that | it | ?
+23929,terms related to specific items or products,0.009510,0.0,1.1,integrated | electron | features | initi | network | ro,. | � | (space) | system | factor | d
+10656,"phrases involving overseeing, directing, leading, presiding over, or managing activities and individuals",0.001163,40.0,2.7,oversees | ming | directed | direct | lead | ising,of | the | for | in | with | on
+23056,words or phrases related to specific entities,0.000950,100.0,98.9,b,b | - | ba | bi
+2063,words related to active engagement or involvement in various activities,0.000663,100.0,18.1,activity,activity | activ | active | activities | processes | events
+6260,legislative and legal terminology related to laws and regulations,0.002680,40.0,8.2,"that | , | require | says | allows | prohibits","(space) | , | the | that | is | )"
+18596,"titles or positions related to management, leadership, or expertise",0.000997,60.0,6.9,manager | specialist | ant | partner | supervisor | ner,ty | ist | no | ologist | attorney | coach
+7264,"terms related to a specific name, ""Tony""",0.000986,100.0,0.0,ony,oma | my | omy | any | ery | umpy
+7818,phrases or sentences starting with 'we',0.002568,100.0,35.1,we,i | we | our | have | to | us
+4669,"references to the name ""Carl""",0.000235,100.0,0.0,carl,ol | ön | expl | cm | cust | phil
+17792,speeds or rates expressed in various units,0.000598,40.0,10.0,/ | per,per | kg | / | � | ot | a
+14679,phrases indicating the suggestion to skip ahead in a text or a task,0.000395,100.0,0.0,skip | skipped,+++ | missing | missed | jump | avoid | �
+2988,"comparative phrases using the word ""more""",0.001107,100.0,79.4,more,more | less | ] | txt | most | further
+2636,phrases related to police investigations,0.001015,100.0,21.0,are | were | have,are | to | they | have | is | were
+10487,descriptions or mentions of different ethnicities or religious affiliations,0.001338,20.0,2.5,single | gay | white | black | straight | hispanic,"black | ' | zero | new | - | """
+16644,terms related to reversing or undoing actions or processes,0.000833,100.0,0.0,reverse,trans | resonance | tr | re | hem | induced
+16032,phrases related to communication and coordination,0.016624,0.0,7.6,are | important | is | underway | _ | this,"the | . | a | , | of | to"
+3573,"instances where the phrase ""no"" is immediately followed by the number 9",0.000241,100.0,43.8,no,no | any | little | nothing | 't | limited
+9877,"phrases related to the word ""chrom""",0.000938,100.0,0.0,chrom,carcin | cycl | chlor | hist | spect | methyl
+18063,"titles or positions within a company along with the word ""senior"" or ""managing""",0.001274,100.0,1.0,senior | managing | founding | executive,the | . | as | a | best | st
+9538,phrases that indicate disagreement or contrast between different groups of people,0.000633,100.0,1.7,others,other | some | also | else | two | another
+23152,phrases related to transitioning from one state or location to another,0.004105,80.0,24.5,to | over | versus | and,"and | to | , | the | a | for"
+4089,phrases related to sharing resources or responsibilities,0.006529,60.0,17.4,the | hook | ising | create | provided | rators,"the | of | in | , | all | to"
+17938,"instances where communication happens via a specific platform or method, such as ""via Facebook"" or ""via mail.""",0.001287,100.0,0.3,via,using | by | through | from | a | the
+10903,"instances of sentences starting with ""I am"" or ""We are""",0.007994,100.0,17.9,am | are,is | a | the | have | to | are
+17704,"words related to proper names, especially with emphasis on 'ero,' 'ed,' and 'ad.'",0.004257,0.0,3.5,od | ol | ry,"(space) | � | . | i | of | ="""
+6658,instances where something is explicitly made clear or declared,0.000265,100.0,51.3,it,it | them | this | something | easy | made
+19765,specific prepositions 'at' in the text,0.000337,100.0,98.4,at,at | a | @ | ob
+17931,sentences concluding a point or with a strong emphasis,0.005383,40.0,33.8,". | (space) | ."" | … | ? | –","(space) | . | , | ? | ."" | """
+19255,language related to music and sound,0.003028,100.0,62.5,in,in | of | the | on | at | for
+9425,"phrases related to proposed legislation or bills, particularly focused on healthcare or tax issues",0.000677,60.0,3.4,bill | deal | package | plan,act | changes | report | bill | rules | standard
+14581,instances where someone is reaching out to communicate with another person or entity,0.002592,100.0,17.9,to | and,". | to | , | and | (space) | for"
+3002,body parts and physical sensations,0.000917,60.0,8.3,ears | feet | cheeks | lips | face | ass,body | head | ocard | eyes | heart | name
+19539,phrases related to exposure to various substances or conditions,0.000754,60.0,0.0,exposed | exposure | posure,define | ns | induced | exception | indoor | suppose
+12612,verbs related to growth and development,0.000800,100.0,1.8,grew,of | development | became | growth | to | started
+10388,"phrases related to interference, disruption, or compromise",0.002606,40.0,3.7,with | interfering | breaking | compromising | violate | offend,of | the | in | to | with | modify
+18862,phrases related to collective action and making progress together toward a common goal,0.002544,40.0,16.9,"we | can | to | you | will | ,","to | , | and | can | the | for"
+7933,phrases containing profanity and aggressive language,0.002285,60.0,8.4,w | f | m | j | k | pr,� | - | p | g | f | m
+9513,phrases related to seeking or pursuing something,0.001459,100.0,91.4,to,to | can | may | at | on | that
+6025,text enclosed in unusual characters (e.g. Ċ) that likely signify special formatting or symbols in the document,0.001661,0.0,0.0,(space),"(space) | "" | + | ( | : | =>"
+6205,legal terms related to sentencing and imprisonment,0.003312,100.0,33.1,". | and | ,",". | , | (space) | the | and | a"
+6118,future events or plans,0.000456,100.0,79.8,be,be | being | become | have | to | the
+1080,names of political figures and entities,0.001720,100.0,45.0,k | b | c | p | m | z,c | m | d | p | b | l
+20079,sporting events or competitions,0.004699,20.0,7.9,for | with | vs,= | + | for | - | in | to
+21517,referenes or mentions of UFC events,0.000274,100.0,0.0,ufc,cardiac | cardiovascular | chapter | nhl | jquery | ma
+8521,fractions or numerical ranges,0.001808,100.0,26.5,1 | one | 4 | 3 | two,"2 | 1 | - | 3 | "" | 4"
+15614,references to authors or writers,0.000570,100.0,3.4,author,"authors | github | : | ""> | author | writer"
+2263,words related to firearms,0.000364,100.0,0.0,shotgun | rifle | ifles | rifles,mus | sharp | ocular | cattle | scope | railroad
+2943,"instances where the text formatting is not standard text, such as special characters or formatting markers",0.008427,80.0,8.9,for | in | watch | � | (space) | what,"(space) | the | � | in | . | ,"
+22240,"names of individuals, specifically with a preference for the surname ""Edwards""",0.000413,100.0,0.0,edwards | richards | wards,$$ | archives | (space) | ed | woodward | duct
+4267,words related to softness or smoothness,0.000164,100.0,66.0,sl,sl | sulf | � | aggreg | sulph | lur
+4900,technical terms and jargon related to technology and industry partnerships,0.013513,0.0,0.8,ically | mi | co | sr | vital | ft,- | r | a | p | c | �
+1266,terms related to various occupations or designations,0.004930,20.0,1.4,hy | professional | grocery | 2048 | gold | weight,"(space) | - | "" | o | x | high"
+2629,"words related to physiological processes and medical conditions, such as vascular dysfunction and cell proliferation",0.030916,60.0,0.6,deposition | progression | formation | morphology | proliferation | accumulation,"of | ) | in | - | , | and"
+22915,phrases related to being confined or trapped,0.000788,100.0,0.0,confined | trapped | captive | imprisoned,ed | ral | limited | � | enc | localized
+17714,terms related to legal and familial relationships,0.002745,100.0,7.5,and | or | -,", | . | (space) | and | of | in"
+22396,names of locations or institutions related to a specific city (Baltimore) and its sports teams,0.000265,100.0,0.0,baltimore,ardi | blood | clay | salt | bar | bleeding
+12821,news headlines or article titles with recommendations or top picks,0.000572,20.0,0.3,transcript | advertisement | photos | photo | articles | article,ribut | ef | class | > | public | :
+23110,references to continuous or ongoing actions or events,0.000940,100.0,0.8,continued | continuing,"increased | early | increasing | , | recent | significant"
+17189,"mentions of specific locations, most notably mountains",0.005237,40.0,1.1,last | first | financial | address | fourth | process,(space) | a | s | < | work | 1
+9031,moments in time or periods of duration,0.000848,60.0,13.3,moment | hours | while | weeks | awhile | min,years | time | days | hours | h | min
+17098,sentence fragments ending in punctuation marks,0.000907,0.0,0.0,(space),(space) | % | under | \ | : | st
+7716,phrases related to extensive coverage and distribution,0.000366,100.0,61.1,the,the | . | a | whole | in | world
+7051,"mentions of the word ""bread""",0.000166,100.0,0.0,bread,substr | plurality | opoly | rice | rye | pattern
+22265,"the word ""Well"" at the beginning of sentences",0.000215,100.0,55.3,well,well | any | actually | such | oh | yeah
+19326,proper nouns,0.001948,80.0,11.1,republican | police | jersey | maryland | afghan | federal,united | . | state | go | s | old
+13743,keyword phrases or terms indicating programming-related issues,0.003808,0.0,12.5,ire | of | have | was | that | re,"is | of | in | to | , | @"
+18995,medical conditions or physical symptoms,0.028829,0.0,0.1,(space),(space) | $ | � | class | \ | ic
+9018,references to enhancing the well-being or productivity of a group or community,0.003807,20.0,2.8,world | profiles | companies | plets | heroes | atmosphere,) | $ | them | it | class | to
+14764,"photographs with captions indicating a specific date, location, and photographer",0.000211,100.0,6.6,photo,at | see | c | photo | the | string
+16143,information that is usually kept private or details that are revealing,0.008398,0.0,0.8,"ms | method | rebuild | ature | "" | place",") | , | in | factor | 2 | it"
+21634,phrases related to providing information or guidance,0.002656,100.0,45.9,and | & | or,"and | , | : | or | / | (space)"
+21010,references to monetary amounts,0.000277,80.0,77.7,a | an,a | / | the | b | an | per
+22944,phrases or sentences indicating an end or completion,0.000150,100.0,68.6,over,over | than | up | healing | down | ~
+11710,statements related to the release or publication of documents or books,0.007175,80.0,18.0,is | was | come | vanished | book | have,", | . | ) | is | and | ("
+2699,"social media related phrases, particularly focusing on following accounts on Facebook and Twitter",0.001043,100.0,90.9,and,"and | , | or | with | & | plus"
+10627,height and weight measurements of individuals,0.001636,60.0,4.1,foot | ' | 3 | 5 | 8 | 4,", | . | - | define | age | to"
+24476,"specific versions of JavaScript (ES5, ES9, ES8, ES6, ES7) in text",0.000815,100.0,10.8,es,es | software | ed | ms | en | ec
+3779,"mentions of the term ""Obamacare"" in various contexts",0.000121,100.0,0.0,obamacare | aca,eclipse | healthcare | brexit | redux | act | ob
+15939,phrases related to different types of roles or assignments,0.000477,100.0,31.5,role,role | function | either | roles | functions | involvement
+19237,"phrases related to an individual person, specifically referring to them as ""guy""",0.000230,100.0,6.9,guy,man | dad | guy | girl | ty | policeman
+20648,words related to distribution and allocation,0.002998,80.0,0.7,inates | distributed | distribution | allocations | disproportionately | redist,of | - | the | in | between | ed
+10986,phrases related to instructions or steps in a process,0.002921,0.0,0.0,�,� | } | ic | * | > | and
+6238,phrases indicating a decision or judgment based on certain criteria,0.001237,100.0,22.4,on,on | to | from | by | of | with
+7963,terms related to pets,0.000366,100.0,0.0,pet,"""/> | et | planet | tmp | ter | veterinary"
+531,specific items or topics under discussion mentioned in phrases,0.001310,80.0,1.7,question | herein | existence | studied | stake | involved,investigated | studied | ant | appeals | appellant | lee
+23969,"references to specific draft events in sports (NBA, NHL, NFL) where athletes are chosen",0.003286,100.0,0.4,award | draft | prize | show,version | foundation | public | software | ies | license
+8881,mentions of the ability to do specific actions or tasks,0.001376,100.0,93.5,can,can | could | p | couldn | to | really
+3838,mentions of the length of written works in terms of pages,0.002797,100.0,92.9,of,of | in | with | by | n | for
+23112,personal pronouns and verbs indicating personal actions,0.004080,100.0,78.4,i | we,i | you | we | they | it | he
+7224,words and phrases related to strong or extreme emotions or qualities,0.001548,0.0,0.0,� | (,� | (space) | > | ( | ; | \
+12191,specific occupational roles and nationalities,0.011899,40.0,10.4,", | preferred | on | rarely | ), | has",", | the | . | and | to | of"
+5586,references to women's representation and gender diversity in different fields and organizations,0.003587,80.0,7.7,in | nominee | the | judges | entering | entered,"in | of | to | the | , | with"
+10896,expressions related to feeling tired or fed up with a situation,0.000411,100.0,18.9,of | up,of | with | to | on | in | stuck
+13963,"mentions of the name ""Buktu"" with various spellings",0.000544,100.0,3.2,uk,т | uit | � | link | k | uk
+2037,phrases indicating media playback functionality,0.000386,100.0,63.9,is,is | are | was | but | has | type
+3296,television shows or programs that are being aired or have been aired,0.000462,100.0,5.7,aired | air,published | released | air | ed | of | on
+4795,phrases indicating significance or importance in achieving goals or outcomes,0.001593,80.0,9.4,in | instrumental | with | for,of | in | for | to | the | with
+22861,items that are closely related or analogous to something else,0.001487,100.0,47.2,to,to | of | like | the | with | on
+7168,words related to hiking trails,0.000298,100.0,0.0,trail,path | (space) | creek | tra | miles | track
+1482,phrases introducing new information or explaining a situation,0.000483,100.0,94.2,so,so | therefore | hence | thus | sandra
+18804,terms related to software or technology applications,0.001019,100.0,13.3,application,app | application | applications | applied | apps | ation
+20781,words related to magic or fantasy,0.000886,100.0,6.2,ag,� | tag | ag | g | ig | (space)
+17504,"time-related references, particularly mentioning the span of years",0.000294,100.0,53.3,last,last | ]. | next | final | previous | past
+19731,"names starting with the letter ""Z""",0.000277,100.0,73.2,z,z | � | zinc | zero | r | pr
+22301,government agencies and regulatory bodies,0.000906,100.0,2.1,administration | agency | organization,foundation | department | committee | league | association | )
+2424,references to political figures and the act of being elected president,0.000359,100.0,21.1,president | governor,president | presidential | secretary | king | governor | leader
+874,"mentions of the word ""Fun""",0.000479,100.0,8.1,fun,functional | fun | function | functions | prob | aw
+4077,terms related to motives or motivations,0.000411,100.0,0.0,motivation | motives | ivation | motive,cataly | rotein | catalyst | driven | purpose | motor
+20807,phrases related to progress or achievement,0.001031,0.0,0.0,�,============ | � | ! | ======== | // | **
+6177,proper names related to the state of Arizona,0.003588,100.0,3.2,z | ad,"- | (space) | � | . | and | ,"
+19868,copyright statements,0.001065,100.0,10.1,copyright,lic | ense | copyright | enses | warrant | licensed
+18872,instances related to financial transactions or donations,0.002393,80.0,4.9,will | go | to | went | money | proceeds,"to | - | is | reserved | will | ,"
+3922,references to a single-payer healthcare system,0.000610,100.0,15.3,single,single | heter | - | double | ole | one
+12819,phrases related to burglary,0.000379,40.0,0.0,thieves | robbery | burglary | robberies | theft,cer | ter | ver | garage | in | murders
+2999,words relating to dirtiness or filthiness,0.000293,100.0,11.4,gr,gr | sol | dist | err | $_ | excav
+12128,"the preposition ""to""",0.000123,100.0,93.0,to,to | il | it | . | z | pers
+3802,technical terms related to software updates and management,0.008539,40.0,0.8,update | width | flow | driver | pricing | validation,) | _ | (space) | : | - | 2
+1192,words related to hydration and related concepts,0.000947,100.0,0.0,hyd,gly | yd | cycl | h | gast | hex
+19841,mentions of significant events or incidents,0.006890,40.0,11.6,"after | plans | warned | say | , | as","a | , | the | to | . | of"
+708,"instances where the concept of ""first-person"" is mentioned",0.000386,100.0,44.3,-,"- | (space) | first | of | _ | ,"
+6376,words related to the color monochromatic,0.000601,100.0,0.0,och,ch | ach | ich | complexes | igen | ocy
+6061,terms related to computer science,0.002215,100.0,1.1,science | psychology,care | health | ology | research | technology | management
+23531,mentions of high-ranking positions within organizations,0.000250,100.0,15.4,chief,"reme | chief | and | , | principal | (space)"
+4059,phrases related to product releases or launches,0.003895,100.0,78.2,.,". | (space) | ). | ! | the | ,"
+15703,URLs or web links containing 'co',0.000043,100.0,12.0,co | medium | com | nz,and | co | credit | (space) | coin | —
+6900,"keywords related to various events and topics, potentially related to news or articles",0.004009,100.0,55.2,.,". | (space) | ? | ."" | : | ]."
+23827,"references to the brand ""Cadbury""",0.000522,100.0,1.0,cad,cent | cohort | le | cd | cf | ad
+2001,technical terms and processes related to various industries,0.011644,40.0,0.9,panel | mist | unit | racks | committee | dance,", | a | "" | ) | in | is"
+22260,adjectives or phrases related to the intensity or significance of a situation,0.003226,40.0,2.4,atmospheric | competitive | custom | unforeseen | basic | environmental,< | - | (space) | a | new | of
+746,sequences of numbers displayed in a specific format,0.018344,0.0,2.5,56 | \ | ff | 04 | 3 | -------,"(space) | - | . | � | ( | """
+17833,locations or places,0.001539,100.0,49.7,",",", | . | ) | (space) | and | in"
+13946,phrases expressing comparison or contrast,0.004994,60.0,3.2,exactly | likely | is | about | long | like,"(space) | this | is | of | to | ,"
+20335,phrases related to the passage of time or duration,0.000133,100.0,19.5,course,course | period | way | progression | progress | order
+3325,phrases related to critical analysis and intellectual engagement,0.006826,0.0,1.9,show | its | flawed | premature | fully | remarkable,of | # | the | to | (space) | a
+8517,phrases related to actions of discarding or casting away something,0.000572,100.0,0.0,throw | throwing | throws | thrown | threw,exception | ting | cast | ins | )( | pass
+2293,terms related to specific dates or events,0.002873,40.0,1.0,season | fortnight | also | contract | protests | days,"(space) | of | , | � | for | in"
+7236,adjectives related to intense or charged situations,0.000759,100.0,0.5,heated | tense | chaotic | volatile | turbulent | tumultuous,d | y | hot | exciting | ` | speed
+2358,Pokémon-related terms and information,0.014033,0.0,0.1,defendants | invention | fig | rane | embodiments,license | c | relates | . | $ | h
+21198,mentions of political appointments and nominations,0.004730,20.0,5.7,"replacement | 's | , | . | is | aster","(space) | , | . | the | to | he"
+9865,"information related to real estate, specifically emphasizing the number of bedrooms in housing units",0.004696,40.0,1.3,sale | unit | vill | development | condo | a,"in | , | of | a | and | the"
+11478,texts discussing roles or actions of individuals in different contexts,0.002339,80.0,17.6,can | have | would | are | does,is | has | are | have | can | to
+14289,the possessive form of names ending with 's',0.000535,100.0,92.8,s,s | 's | $_ | his | um | series
+5908,phrases indicating errors or issues,0.000292,100.0,5.4,wrong,problem | right | wrong | up | fine | abnormal
+2000,phrases related to environmental sustainability,0.000374,100.0,7.0,green,cy | green | red | black | white | blue
+16503,"terms related to crime incidents or attacks, specifically focusing on terms like ""attacker,"" ""gunman,"" ""opened fire,"" and ""shooter.""",0.000439,60.0,1.2,attackers | shooter | gunman | attacker | bomber,lee | walker | goalkeeper | driver | attack | defendant
+15306,statistics related to baseball pitching performances,0.000703,20.0,0.0,hander | innings | pitchers | pitched | era,il | http | cli | coli | rotation | strain
+1290,"mentions of the term ""robot""",0.002606,80.0,4.0,os | vel | ob | el | eg | it,. | - | � | ct | ag | ocy
+19545,proper nouns related to individuals or organizations,0.005850,0.0,0.2,ace | trou | concentration | asc | sm | no,lic | app | general | bas | ell | of
+3306,percentages and numerical figures,0.001196,0.0,19.8,5 | 6 | 60 | 3 | 226 | 10,unless | 10 | 2 | 30 | 13 | 3
+24465,statistics related to sports performance,0.000869,20.0,4.5,of | - | out | x | and | in,"/ | , | ( | - | and | of"
+24462,numerical data and statistics,0.007728,40.0,5.0,to | road | nature | contrary | second | world,a | the | of | in | to | for
+6532,"words related to legal actions, such as ""rejected"" and ""petition.""",0.001752,80.0,3.3,dismissed | rejected | with | barred | ordered | granted,"the | to | for | a | , | (space)"
+8524,phrases related to consequences and outcomes,0.005065,20.0,10.8,they | she | you | a | did | looked,"the | a | . | to | you | ,"
+11749,instances where something is waiting for someone or something in various contexts,0.000143,100.0,4.9,waiting,wait | await | awaiting | lurking | awaits | waited
+23973,"references to locations or places, particularly names of cities or regions",0.000317,100.0,56.9,.,. | - | / | ent | saint | ap
+15408,proper nouns or names,0.003738,20.0,0.9,mor | but | le | green | greg | pot,l | lic | c | p | h | m
+18670,"locations or geographic entities containing the word ""Island""",0.000439,100.0,1.6,island,oid | ine | ia | oids | falls | ic
+5551,mentions of statements made by someone,0.000454,100.0,26.0,says,says | say | that | saying | claims | said
+22862,names of people and positions in political contexts,0.001832,100.0,72.4,",",", | ( | ., | ), | . | and"
+22041,words related to politics and social issues,0.000670,100.0,0.0,eg,g | ig | ag | ie | ug | ë
+6665,transcripts or text passages,0.000618,100.0,0.0,transcript,therm | text | coli | hundred | code | ph
+1902,phrases indicating a decision or conclusion being reached,0.000491,100.0,46.8,to | down,to | into | the | down | for | of
+22157,"time-related expressions, durations, and percentages",0.000911,80.0,16.1,20 | 4 | 3 | 25 | 6 | 10,- | 10 | 6 | 5 | % | 2
+5184,words or phrases related to being prepared or ready for something,0.000203,100.0,14.7,ready,ready | prepared | - | preparing | === | open
+5306,phrases related to non-response or lack of immediate response to inquiries or requests for comments,0.000230,0.0,1.5,returned | immediately | clarify | elaborate | respond | reply,not | thanks | . | t | to | no
+11216,words related to military actions and strategies,0.019900,40.0,10.4,to | since | of | which | ensure | at,"the | of | to | , | in | a"
+17349,mentions of creativity or creative activities,0.000386,100.0,0.0,creative,dynamic | ative | creation | computational | freelance | ive
+8214,specific names of individuals and possibly their titles,0.003003,20.0,3.5,james | marion | grace | donald | randall | jenny,. | j | a | john | h | l
+3840,words related to shelter,0.000336,100.0,0.0,shelter | sheltered,socket | coping | hel | support | cover | ocket
+19555,words related to the publishing and dissemination of information,0.002809,80.0,1.3,publish | release | post,run | write | ribute | load | send | show
+14493,phrases related to cutting or reducing something,0.000239,100.0,35.3,cutting | cut | cuts,cut | cutting | - | las | ing | sliced
+21810,proper nouns related to individuals,0.002876,20.0,3.6,ic | á | ian | el | en | an,� | o | ies | ar | os | -
+5728,"references to a specific name ""Levi""",0.003557,100.0,0.0,injunction | igf | levi,(space) | )/ | helial | insulin | � | cell
+432,verbs indicating a decrease or reduction in something,0.000886,100.0,12.1,cut | reduce | raise | lower | boost | lowering,set | of | increase | reduce | change | improve
+15454,"words related to geographical locations, specifically places with the word ""Pine"" in their name",0.001058,100.0,0.0,pine | gon | rouse,cardiovascular | rox | one | athe | pancreat | process
+22324,phrases or words related to official briefings or meetings,0.000174,100.0,0.0,briefing | brief | briefs | briefings,reserved | brief | nass | pref | summary | int
+13431,"phrases containing the term ""at least""",0.000577,80.0,1.2,least | rather,", | define | particularly | specifically | or | even"
+18648,mentions of the Chevrolet Camaro car model,0.002315,100.0,0.0,aro | arat | arian,(space) | apache | ar | oma | coronary | rosc
+16665,indications or instances of evaluation or judgment,0.001654,80.0,22.5,from | of | the | on | by,by | from | the | of | on | to
+10205,pronouns and verbs related to personal qualities or actions,0.000516,100.0,41.4,he | it | we | they,i | version | you | they | it | he
+21264,"instances of phrases mentioning multiple items, often in a list or comparison",0.000519,100.0,10.8,other,more | of | other | particularly | such | following
+11703,phrases related to building on previous ideas or momentum,0.000780,100.0,40.2,on | upon,on | from | the | to | of | with
+12735,NFL team names and player names,0.000763,80.0,0.5,nfl | saints | ravens | nfc | vikings | seahawks,football | pass | bowl | giants | back | quarter
+21548,descriptive phrases expressing difficulty or challenges,0.002897,80.0,17.7,not | one | lots | is | also | but,"(space) | a | is | the | , | not"
+8222,proper names of people or places,0.002409,40.0,3.1,t | k | ad | ush | ar | sh,""" | - | � | / | in | i"
+5027,phrases indicating conditions or exceptions,0.000526,100.0,0.0,unless,"if | ""); | except | required | when | &&"
+18369,names of individuals and their colleagues,0.006435,40.0,32.9,and | ( | : | adi | (space) | rew,". | , | (space) | of | by | to"
+22636,phrases related to formal statements or declarations,0.000345,100.0,88.3,in,in | (space) | on | released | + | --------------------------------
+407,proper nouns related to government officials speaking on a variety of topics,0.001347,100.0,13.8,said | announced | told,"said | . | that | (space) | , | the"
+15006,phrases related to books and reading,0.003523,40.0,4.6,game | app | book | content | films | games,data | file | app | software | image | film
+24299,terms related to right-wing political ideologies and movements,0.000316,100.0,72.8,-,- | } | and | right | � | ight
+2591,"phrases containing the sequence ""gu""",0.000329,100.0,8.1,gu,u | gu | gui | cu | bu | cmd
+11007,phrases related to securing or closing something,0.000495,100.0,0.0,ey,é | е | appar | ardi | sey | 38
+24216,mentions of magazine issues or editions,0.000314,100.0,14.0,issue,issue | issues | issued | administration | area | problem
+1497,terms related to fonts,0.001489,100.0,0.0,font,"- | ="" | gast | ense | text | theme"
+17836,self-referential phrases signaling the speaker's thoughts or actions,0.000827,100.0,14.5,i | it | he | we | you,that | the | a | it | is | to
+9203,instances where actions or events are being described,0.002816,60.0,9.5,been | have | hundreds | there | they | i,the | been | to | a | as | in
+4418,Python code patterns related to Django,0.010038,100.0,27.3,.,. | - | _ | ( | (space) | /
+7868,"phrases related to laws, amendments, and legal documents",0.005475,40.0,3.4,d | 370 | article | states | act | a,". | (space) | , | ( | h | relates"
+15788,"specific mentions of days of the week, such as 'Thursday' or 'Sunday', paired with prepositions like 'on' or 'in'",0.001266,100.0,22.3,on | in,in | the | on | at | a | as
+11541,instances of the word 'retro',0.000618,100.0,0.0,retro,tumor | ro | hydro | portable | oxidative | progressive
+19992,United States Senators,0.000332,100.0,0.0,sen,� | en | rep | vis | resist | ens
+9433,terms related to computer programming and technical concepts,0.032215,0.0,0.3,hook | check | stop | fuse | weight | alive,- | in | (space) | the | of | at
+22066,"specific references to categories, possibly in a technological or organizational context",0.001070,100.0,0.0,category,type | group | class | groups | genus | types
+11770,"the word ""all.""",0.000171,100.0,55.7,all,all | everyone | both | us | alike | guys
+19342,references to awards and award-winning related terms,0.000519,100.0,0.0,oscar | emmy,plurality | for | awards | year | winner | award
+20766,behavior-related words and phrases,0.000578,80.0,0.0,behavior | behaviour | aviour,exhibited | of | exhibit | syntax | habits | conduct
+20351,words related to clothing or articles of clothing,0.000378,100.0,0.0,clothes | clothing | othing,css | s | dress | shoes | shirt | ody
+4336,proper nouns and names of places,0.007454,0.0,4.7,st | + | } | a | t | ot,"(space) | - | , | . | and | 2"
+23449,"references to the sports team ""Wolfpack""",0.000584,100.0,0.0,wolf,std | replication | }; | optical | � | ;
+10167,phrases related to explanations or descriptions,0.005561,20.0,23.0,through | from | the | with | by | inside,the | in | by | a | on | of
+12714,"mentions of the specific name ""Simeone""",0.000513,100.0,0.0,ime,time | ы | mia | operative | istence | mare
+13579,phrases indicating emphasis or importance,0.001326,0.0,0.0,�,"� | m | (space) | , | j | \"
+21326,"references to locations inside a vehicle, specifically focusing on the back seat",0.000318,100.0,14.4,front | back,front | north | main | back | end | background
+2645,words related to the function or operation of systems or objects,0.001137,100.0,15.7,function | functional,function | functions | activity | dysfunction | regulation | functionality
+49,economic terms related to prices and cost,0.011104,0.0,3.4,'s | is | ' | browser | cell | interest,the | a | of | in | - | to
+19483,references to chairmen or chairman positions,0.000140,100.0,0.0,chairman,before | president | businessman | chief | chair | receiver
+6301,financial amounts presented in a specific format,0.005441,0.0,2.8,"} | ., | for | 38 | in | py","(space) | , | of | = | : | +"
+22891,references to controversial or secret actions taken by authority figures or institutions,0.002780,0.0,0.6,of | paid | raided | pushing | ized | detain,to | of | in | the | with | for
+10957,references to spatial movement and positioning,0.021663,0.0,4.7,if | like | ds | is | measured | activation,"the | of | to | a | in | ,"
+5245,"references to livestock, primarily focusing on sheep",0.000885,100.0,0.2,sheep,� | hem | ox | recomb | wavelength | ax
+7845,references to specific groups or entities mentioned in the text,0.006218,60.0,23.9,are | they | mccl | : | ent | as,", | the | are | . | of | as"
+7310,US state names,0.001483,40.0,4.3,pennsylvania | california | oklahoma | australia | colorado | michigan,inc | . | jr | c | new | usa
+20886,phrases describing strong and clear contrasts,0.000415,60.0,0.0,sharply | stark | glaring | profound | strikingly,marked | faced | distinct | dramatically | inct | ly
+14684,technical instructions for using printers and troubleshooting errors,0.016080,60.0,1.1,error | message | prompt,(space) | the | . | a | : | is
+12407,phrases related to specific geographical locations,0.001380,100.0,3.5,ot | p | b | ro,". | enses | - | � | yl | ,"
+23276,information requests for crime-related incidents,0.001739,0.0,2.4,questions | any | has | queries,you | if | any | to | anyone | or
+22078,words related to running and racing,0.006946,60.0,7.4,m | meters | 59 | 200 | 1000,"the | in | , | a | of | -"
+18617,words related to luck,0.000288,100.0,0.0,luck,kin | ` | event | util | g | lucky
+24306,"descriptive phrases or clauses introduced by words such as 'which', 'that', and 'and'",0.002976,100.0,7.6,as | in | and | also | that | which,"born | the | . | e | "" | i"
+1033,dates and events,0.012690,0.0,0.6,2018 | 8 | 53 | 2 | hot | idae,". | 0 | , | * | (space) | """
+13181,recommendations or suggestions,0.000565,80.0,0.9,recommend | suggest | end | recommends,must | should | permitted | to | say | consider
+22997,phrases related to legal and social regulations,0.009318,60.0,27.3,of | an | obese | after | along | cessive,of | the | in | to | a | for
+18594,phrases where someone is confirming information or asserting correctness,0.000256,100.0,39.0,right,"right | wrong | , | ou | fine | yeah"
+13704,"mentions of social interactions, friendships, and connections between people",0.002708,100.0,41.2,. | and | (space),". | (space) | , | and | � | """
+21698,events related to changes in a person's status or situation,0.000909,60.0,3.5,release | ion | death | retirement | discovery | defeat,use | birthday | application | announcement | decision | support
+23232,"the adjective ""bold"" in various contexts",0.000219,100.0,0.0,bold,colorful | proud | confident | alert | strong | sleek
+1532,mentions of sports teams in Philadelphia,0.000429,100.0,0.0,philadelphia,-> | � | ococ | ph | por | achy
+5428,"words related to the word ""pale"" or 'le'",0.000799,100.0,29.0,le,le | � | les | ole | ine | ile
+14593,file photos,0.000243,100.0,5.0,photo | photographer,photo | picture | image | ed | images | blog
+2093,accidents and incidents involving humans and animals,0.007396,20.0,1.6,tilt | win | rematch | mine | rial | deal,function | file | error | study | service | example
+8494,legal and legislative terms and references,0.009316,20.0,9.8,", | of | (",", | . | - | ( | the | of"
+22987,instances of people being criticized or attacked for various reasons,0.000855,100.0,75.8,for,for | . | their | over | the | -
